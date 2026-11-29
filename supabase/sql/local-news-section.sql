@@ -1,4 +1,4 @@
--- قسم «أخبار كفر الشيخ»: كل ما يُنشر عن المحافظة من مصادر يُسمح بها برنامجيًا.
+-- قسم «أخبار محلية»: كل ما يُنشر عن المحافظة من مصادر يُسمح بها برنامجيًا.
 --
 -- لا DDL هنا: التخطيط (list) والمصدر (json) والأعمدة كلها مستخدمة فعلًا، فالقيد
 -- sections_layout_check وsections_source_kind_check لا يحتاجان تعديلًا. القسم يُكتب
@@ -30,9 +30,9 @@ insert into public.sections
   (id, title, subtitle, icon, layout, source_kind, sort_order, enabled, show_on_home,
    notify_default, allow_breaking, items_source, note)
 values
-  ('local_news', 'أخبار كفر الشيخ',
+  ('local_news', 'أخبار محلية',
    'أخبار المحافظة: البوابة الرسمية وخلاصات الوكالات، مع ذكر المصدر لكل خبر', 'place', 'list', 'json', 45,
-   true, true, false, true, 'admin',
+   true, true, true, true, 'admin',
    'يملؤه .github/scripts/sync-news.mjs آليًا: البوابة الرسمية kfs.gov.eg + بحث NewsAPI بكلمات المحافظة + فلتر على الخلاصات العربية الموجودة. البطاقة عنوان وملخّص قصير ورابط للمصدر، لا متن منقول. العناصر الآلية يبدأ slug بالبادئة rss-؛ العناصر اليدوية لا يمسّها المزامن.')
 on conflict (id) do update
   set title         = excluded.title,

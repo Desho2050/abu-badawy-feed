@@ -10,6 +10,7 @@ on:
     paths:
       - '.github/scripts/publish.mjs'
       - '.github/workflows/publish.yml'
+      - 'tools/gen-team-fixtures.mjs'
 
 permissions:
   contents: write
@@ -30,6 +31,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
+
+      - name: Refresh Egypt, Al Ahly and Zamalek fixtures (at most every six hours)
+        run: node tools/gen-team-fixtures.mjs --max-age=21600
 
       - name: Render index.json + sections + legal + prices from Supabase
         run: node .github/scripts/publish.mjs

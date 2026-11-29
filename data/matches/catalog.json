@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-20 04:39",
-  "updatedAt": "2026-10-20 04:39",
+  "generatedAt": "2026-11-28T22:39:28.005Z",
+  "updatedAt": "2026-11-28T22:39:28.005Z",
   "attribution": {
     "live": {
       "name": "ESPN",
@@ -11,9 +11,14 @@
       "name": "ويكيبيديا العربية — قالب:جدول الدوري المصري الممتاز 2026-27 (CC BY-SA 4.0)",
       "url": "https://ar.wikipedia.org/wiki/قالب:جدول_الدوري_المصري_الممتاز_2026-27",
       "updated": "10 سبتمبر 2026"
+    },
+    "fixtures": {
+      "name": "ESPN Core",
+      "url": "https://sports.core.api.espn.com/v2/sports/soccer/teams/{id}/events?limit=100",
+      "generatedAt": "2026-11-28T22:39:28.005Z"
     }
   },
-  "note": "النتائجُ الحيّة من بوابة ESPN العامة؛ جدولُ الدوري المصري منقولٌ من ويكيبيديا العربية (CC BY-SA 4.0) بختم تاريخها. الأسماءُ العربية في teams.json منقولةٌ عن مقالات ويكيبيديا العربية، والنادي الذي لا مقالةً عربيةٌ ثقةً باسمه يبقى بلاتينيَّه.",
+  "note": "النتائجُ الحيّة من بوابة ESPN العامة؛ جدولُ الدوري المصري منقولٌ من ويكيبيديا العربية (CC BY-SA 4.0) بختم تاريخها. الأسماءُ العربية في teams.json منقولةٌ عن مقالات ويكيبيديا العربية، والنادي الذي لا مقالةً عربيةٌ ثقةً باسمه يبقى بلاتينيَّه. مواعيد منتخب مصر والأهلي والزمالك من ESPN Core؛ egy.1 يبقى اسم ملف ترتيب ويكيبيديا المنشور، لا مسار ESPN حيّ.",
   "competitions": [
     {
       "slug": "eng.1",
@@ -131,6 +136,36 @@
       "feedUrl": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.champions/scoreboard",
       "sourceName": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/"
+    },
+    {
+      "slug": "team.2620",
+      "arName": "منتخب مصر",
+      "group": "egypt",
+      "live": false,
+      "feedUrl": "data/matches/team-fixtures.json",
+      "teamId": "2620",
+      "sourceName": "ESPN Core — مباريات الفرق",
+      "sourceUrl": "https://sports.core.api.espn.com/v2/sports/soccer/teams/2620/events?limit=100"
+    },
+    {
+      "slug": "team.10207",
+      "arName": "الأهلي",
+      "group": "egypt",
+      "live": false,
+      "feedUrl": "data/matches/team-fixtures.json",
+      "teamId": "10207",
+      "sourceName": "ESPN Core — مباريات الفرق",
+      "sourceUrl": "https://sports.core.api.espn.com/v2/sports/soccer/teams/10207/events?limit=100"
+    },
+    {
+      "slug": "team.8392",
+      "arName": "الزمالك",
+      "group": "egypt",
+      "live": false,
+      "feedUrl": "data/matches/team-fixtures.json",
+      "teamId": "8392",
+      "sourceName": "ESPN Core — مباريات الفرق",
+      "sourceUrl": "https://sports.core.api.espn.com/v2/sports/soccer/teams/8392/events?limit=100"
     },
     {
       "slug": "egy.1",

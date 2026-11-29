@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-20 04:39",
+  "generatedAt": "2026-11-28T22:39:28.005Z",
   "license": "CC BY-SA 4.0 — ويكيبيديا العربية",
   "source": "https://ar.wikipedia.org/",
   "teams": {
@@ -170,6 +170,16 @@
     "TP Mazembe": "مازيمبي",
     "Ferencváros": "فيرينتسفاروش",
     "PAOK": "باوك",
-    "Maccabi Tel Aviv": "مكابي تل أبيب"
+    "Maccabi Tel Aviv": "مكابي تل أبيب",
+    "ZAM": "الزمالك",
+    "AFR": "النادي الإفريقي",
+    "Al Ahly": "الأهلي",
+    "AHL": "الأهلي",
+    "CD Primeiro de Agosto": "بريمويرو دي أغوستو",
+    "CPA": "بريمويرو دي أغوستو",
+    "Angola": "أنغولا",
+    "ANG": "أنغولا",
+    "Egypt": "مصر",
+    "EGY": "مصر"
   }
 }

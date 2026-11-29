@@ -533,6 +533,9 @@ function rowFor(item) {
     source_url: item.link,
     tags: item.category ? [item.category] : [],
     fields: {},
+    breaking: item.section === 'local_news' && /(?:^|[\s:：])(?:عاجل|breaking)(?:\s|$)/i.test(
+      [item.title, item.category].join(' ')
+    ),
     status: 'published',
     event_date: null,
     published_at: item.publishedAt,
@@ -559,6 +562,22 @@ async function writeSection(section, rows) {
     else bySlug.set(row.slug, row);
   }
 
+  if (section === 'local_news' && !DRY) {
+    const all = await rest('items', {
+      select: 'id,slug,title,subtitle',
+      section_id: 'eq.local_news',
+      limit: '1000'
+    });
+    const unrelated = (all || []).filter((row) => row.slug?.startsWith('rss-') &&
+      !isLocalNews({ title: row.title, summary: row.subtitle, category: '' })).map((row) => row.id);
+    if (unrelated.length) {
+      await rest('items', { id: 'in.(' + unrelated.join(',') + ')' }, {
+        method: 'DELETE', headers: { Prefer: 'return=minimal' }
+      });
+      console.log('  تنظيف محلي: حُذف ' + unrelated.length + ' خبرًا آليًا لا يخص المحافظة');
+    }
+  }
+
   const inserts = [];
   const updates = [];
   let skipped = 0;
@@ -573,7 +592,7 @@ async function writeSection(section, rows) {
       skipped += 1;
       continue;
     }
-    const { section_id: _drop, ...patch } = row;
+    const { section_id: _drop, breaking: _breaking, ...patch } = row;
     updates.push({ id: hit.id, patch });
   }
 
@@ -679,7 +698,12 @@ if (NEWS_API_KEY && !SKIP_NEWSAPI) {
     try {
       const items = await fetchNewsApi(source);
       console.log('✓ ' + source.name.padEnd(18) + ' ' + String(items.length).padStart(3) + ' عنصرًا');
-      for (const item of items) collect(item);
+      for (const item of items) {
+        if (source.section !== 'local_news' || isLocalNews(item)) collect(item);
+      }
+      if (source.section === 'local_news') {
+        console.log('  فلتر أخبار محلية: بقي ' + items.filter(isLocalNews).length + ' من ' + items.length);
+      }
     } catch (error) {
       console.log('-- WARNING: ' + source.name + ': ' + error.message);
     }

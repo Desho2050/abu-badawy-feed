@@ -265,7 +265,7 @@
     },
     {
       "id": "local_news",
-      "title": "أخبار كفر الشيخ",
+      "title": "أخبار محلية",
       "icon": "place",
       "layout": "list",
       "order": 45,
@@ -278,7 +278,7 @@
         "url": "data/sections/local_news.json"
       },
       "notifications": {
-        "default": false,
+        "default": true,
         "breaking": true
       }
     },
@@ -326,7 +326,7 @@
       "order": 62,
       "home": false,
       "enabled": true,
-      "subtitle": "الدوريات الأوروبية والأفريقية حيّةً، والدوري المصري منسوبًا بتاريخه",
+      "subtitle": "مواعيد منتخب مصر والأهلي والزمالك، ونتائج الدوريات الأوروبية والأفريقية حيّةً",
       "source": {
         "kind": "json",
         "url": "data/matches/catalog.json"
