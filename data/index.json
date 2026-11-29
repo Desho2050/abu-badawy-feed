@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T07:47:51Z",
+  "generatedAt": "2026-11-29T03:10:07Z",
   "notice": null,
   "brand": {
     "name": "قرية أبو بدوي",
@@ -326,7 +326,7 @@
       "order": 62,
       "home": false,
       "enabled": true,
-      "subtitle": "مواعيد منتخب مصر والأهلي والزمالك، ونتائج الدوريات الأوروبية والأفريقية حيّةً",
+      "subtitle": "الدوريات الأوروبية والأفريقية حيّةً، والدوري المصري منسوبًا بتاريخه",
       "source": {
         "kind": "json",
         "url": "data/matches/catalog.json"
