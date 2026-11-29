@@ -734,9 +734,13 @@ for (const items of planned.values()) {
 }
 
 const candidates = [...planned.values()].flat();
-if (!candidates.length) {
+const localCleanupOnly = WANTS_LOCAL && SECTIONS.length === 1 && !candidates.length;
+if (!candidates.length && !localCleanupOnly) {
   console.error('\n-- ERROR: لم يُجلب أي عنصر — تُترك القاعدة كما هي.\n');
   process.exit(1);
+}
+if (localCleanupOnly) {
+  console.log('-- NOTICE: تعذّر جلب خبر جديد؛ يُنظَّف القسم المحلي ويُعاد نشر المحتوى المحفوظ.');
 }
 
 const filled = await backfillImages(candidates);
@@ -762,9 +766,11 @@ for (const [section, items] of planned) {
   await writeSection(section, items.map(rowFor));
 }
 
-if (!written) {
+if (!written && !localCleanupOnly) {
   console.error('\n-- ERROR: لا عناصر للكتابة — تُترك القاعدة كما هي.\n');
   process.exit(1);
 }
-console.log('\nتمت مزامنة ' + written + ' خبرًا في ' + SECTIONS.join(' و ') +
-  '. ينشرها هذا التشغيل نفسه (publish.mjs ثم دفع data/) فيتمدّد التطبيق خلال دقائق.');
+console.log(localCleanupOnly
+  ? '\nاكتمل تنظيف القسم المحلي دون خبر جديد. يُعاد نشر المحتوى المحفوظ الآن.'
+  : '\nتمت مزامنة ' + written + ' خبرًا في ' + SECTIONS.join(' و ') +
+    '. ينشرها هذا التشغيل نفسه (publish.mjs ثم دفع data/) فيتمدّد التطبيق خلال دقائق.');
