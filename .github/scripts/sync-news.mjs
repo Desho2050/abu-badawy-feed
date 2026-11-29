@@ -247,7 +247,7 @@ function hasWord(haystack, term) {
       let before = at;
       while (before > 0 && AR_LETTER.test(haystack[before - 1])) before -= 1;
       const prefix = haystack.slice(before, at);
-      if ([...prefix].every((ch) => CLITIC_LETTERS.has(ch))) return true;
+      if (prefix.length <= 2 && [...prefix].every((ch) => CLITIC_LETTERS.has(ch))) return true;
     }
     at = haystack.indexOf(needle, at + 1);
   }
