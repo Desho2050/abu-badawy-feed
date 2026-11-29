@@ -761,7 +761,7 @@ if (DRY) {
 
 let written = 0;
 for (const [section, items] of planned) {
-  if (!items.length) continue;
+  if (!items.length && !localCleanupOnly) continue;
   written += items.length;
   await writeSection(section, items.map(rowFor));
 }
