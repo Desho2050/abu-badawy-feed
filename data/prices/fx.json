@@ -1,299 +1,299 @@
 {
   "schemaVersion": 1,
   "title": "أسعار العملات",
-  "updatedAt": "2026-12-01T10:25:47.682627+00:00",
+  "updatedAt": "2026-12-02T10:14:14.674634+00:00",
   "rates": [
     {
       "code": "USD",
       "name": "دولار أمريكي",
       "symbol": "$",
-      "value": "54.41"
+      "value": "54.08"
     },
     {
       "code": "EUR",
       "name": "يورو",
       "symbol": "€",
-      "value": "59.25"
+      "value": "58.82"
     },
     {
       "code": "SAR",
       "name": "ريال سعودي",
       "symbol": "﷼",
-      "value": "14.51"
+      "value": "14.42"
     },
     {
       "code": "AED",
       "name": "درهم إماراتي",
       "symbol": "د.إ",
-      "value": "14.81"
+      "value": "14.73"
     },
     {
       "code": "KWD",
       "name": "دينار كويتي",
       "symbol": "د.ك",
-      "value": "174.12"
+      "value": "174.75"
     },
     {
       "code": "GBP",
       "name": "جنيه إسترليني",
       "symbol": "£",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "TRY",
       "name": "ليرة تركية",
       "symbol": "₺",
-      "value": "1.07"
+      "value": "1.06"
     },
     {
       "code": "AFN",
       "name": "أفغاني",
-      "value": "0.8173"
+      "value": "0.8088"
     },
     {
       "code": "ALL",
       "name": "ليك ألباني",
-      "value": "0.6617"
+      "value": "0.6573"
     },
     {
       "code": "AMD",
       "name": "درام أرميني",
-      "value": "0.1511"
+      "value": "0.1502"
     },
     {
       "code": "ANG",
       "name": "غيلدر أنتيلي هولندي",
-      "value": "30.40"
+      "value": "30.21"
     },
     {
       "code": "AOA",
       "name": "كوانزا أنغولي",
-      "value": "0.0585"
+      "value": "0.0581"
     },
     {
       "code": "ARS",
       "name": "بيزو أرجنتيني",
-      "value": "0.0338"
+      "value": "0.0334"
     },
     {
       "code": "AUD",
       "name": "دولار أسترالي",
-      "value": "35.98"
+      "value": "35.84"
     },
     {
       "code": "AWG",
       "name": "فلورن أروبي",
-      "value": "30.40"
+      "value": "30.21"
     },
     {
       "code": "AZN",
       "name": "مانات أذربيجان",
-      "value": "31.98"
+      "value": "31.79"
     },
     {
       "code": "BAM",
       "name": "مارك البوسنة والهرسك قابل للتحويل",
-      "value": "30.29"
+      "value": "30.08"
     },
     {
       "code": "BBD",
       "name": "دولار بربادوسي",
-      "value": "27.20"
+      "value": "27.04"
     },
     {
       "code": "BDT",
       "name": "تاكا بنغلاديشي",
-      "value": "0.4332"
+      "value": "0.4303"
     },
     {
       "code": "BGN",
       "name": "ليف بلغاري",
-      "value": "30.29"
+      "value": "30.08"
     },
     {
       "code": "BHD",
       "name": "دينار بحريني",
-      "value": "144.70"
+      "value": "143.83"
     },
     {
       "code": "BIF",
       "name": "فرنك بروندي",
-      "value": "0.0181"
+      "value": "0.018"
     },
     {
       "code": "BMD",
       "name": "دولار برمودي",
-      "value": "54.41"
+      "value": "54.08"
     },
     {
       "code": "BND",
       "name": "دولار بروناي",
-      "value": "42.14"
+      "value": "41.86"
     },
     {
       "code": "BOB",
       "name": "بوليفيانو بوليفي",
-      "value": "4.58"
+      "value": "4.54"
     },
     {
       "code": "BRL",
       "name": "ريال برازيلي",
-      "value": "9.79"
+      "value": "9.72"
     },
     {
       "code": "BSD",
       "name": "دولار باهامي",
-      "value": "54.41"
+      "value": "54.08"
     },
     {
       "code": "BTN",
       "name": "نولتوم بوتاني",
-      "value": "0.5889"
+      "value": "0.584"
     },
     {
       "code": "BWP",
       "name": "بولا بتسواني",
-      "value": "3.72"
+      "value": "3.71"
     },
     {
       "code": "BYN",
       "name": "روبل بيلاروسي",
-      "value": "18.10"
+      "value": "17.99"
     },
     {
       "code": "BZD",
       "name": "دولار بليزي",
-      "value": "27.20"
+      "value": "27.04"
     },
     {
       "code": "CAD",
       "name": "دولار كندي",
-      "value": "38.11"
+      "value": "37.92"
     },
     {
       "code": "CDF",
       "name": "فرنك كونغولي",
-      "value": "0.0235"
+      "value": "0.0238"
     },
     {
       "code": "CHF",
       "name": "فرنك سويسري",
-      "value": "64.67"
+      "value": "63.96"
     },
     {
       "code": "CLF",
       "name": "CLF",
-      "value": "2,085.29"
+      "value": "2,063.98"
     },
     {
       "code": "CLP",
       "name": "بيزو تشيلي",
-      "value": "0.0528"
+      "value": "0.0522"
     },
     {
       "code": "CNH",
       "name": "يوان صيني (في الخارج)",
-      "value": "8.18"
+      "value": "8.12"
     },
     {
       "code": "CNY",
       "name": "يوان صيني",
-      "value": "8.16"
+      "value": "8.10"
     },
     {
       "code": "COP",
       "name": "بيزو كولومبي",
-      "value": "0.0156"
+      "value": "0.0154"
     },
     {
       "code": "CRC",
       "name": "كولن كوستاريكي",
-      "value": "0.1223"
+      "value": "0.1218"
     },
     {
       "code": "CUP",
       "name": "بيزو كوبي",
-      "value": "2.27"
+      "value": "2.25"
     },
     {
       "code": "CVE",
       "name": "اسكودو الرأس الأخضر",
-      "value": "0.5373"
+      "value": "0.5335"
     },
     {
       "code": "CZK",
       "name": "كرونة تشيكية",
-      "value": "2.43"
+      "value": "2.42"
     },
     {
       "code": "DJF",
       "name": "فرنك جيبوتي",
-      "value": "0.3061"
+      "value": "0.3043"
     },
     {
       "code": "DKK",
       "name": "كرونة دنماركية",
-      "value": "7.93"
+      "value": "7.89"
     },
     {
       "code": "DOP",
       "name": "بيزو الدومنيكان",
-      "value": "0.9019"
+      "value": "0.8935"
     },
     {
       "code": "DZD",
       "name": "دينار جزائري",
-      "value": "0.3959"
+      "value": "0.3929"
     },
     {
       "code": "ERN",
       "name": "ناكفا أريتري",
-      "value": "3.63"
+      "value": "3.61"
     },
     {
       "code": "ETB",
       "name": "بير أثيوبي",
-      "value": "0.3365"
+      "value": "0.3345"
     },
     {
       "code": "FJD",
       "name": "دولار فيجي",
-      "value": "23.64"
+      "value": "23.52"
     },
     {
       "code": "FKP",
       "name": "جنيه جزر فوكلاند",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "FOK",
       "name": "FOK",
-      "value": "7.93"
+      "value": "7.89"
     },
     {
       "code": "GEL",
       "name": "لارى جورجي",
-      "value": "21.00"
+      "value": "20.88"
     },
     {
       "code": "GGP",
       "name": "GGP",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "GHS",
       "name": "سيدي غانا",
-      "value": "4.58"
+      "value": "4.54"
     },
     {
       "code": "GIP",
       "name": "جنيه جبل طارق",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "GMD",
       "name": "دلاسي غامبي",
-      "value": "0.7273"
+      "value": "0.7229"
     },
     {
       "code": "GNF",
@@ -303,62 +303,62 @@
     {
       "code": "GTQ",
       "name": "كوتزال غواتيمالا",
-      "value": "7.10"
+      "value": "7.07"
     },
     {
       "code": "GYD",
       "name": "دولار غيانا",
-      "value": "0.2601"
+      "value": "0.2585"
     },
     {
       "code": "HKD",
       "name": "دولار هونغ كونغ",
-      "value": "6.95"
+      "value": "6.90"
     },
     {
       "code": "HNL",
       "name": "ليمبيرا هنداروس",
-      "value": "2.02"
+      "value": "2.01"
     },
     {
       "code": "HRK",
       "name": "كونا كرواتي",
-      "value": "7.86"
+      "value": "7.81"
     },
     {
       "code": "HTG",
       "name": "جوردى هايتي",
-      "value": "0.4149"
+      "value": "0.4123"
     },
     {
       "code": "HUF",
       "name": "فورينت هنغاري",
-      "value": "0.1604"
+      "value": "0.1595"
     },
     {
       "code": "IDR",
       "name": "روبية إندونيسية",
-      "value": "0.003"
+      "value": "0.0029"
     },
     {
       "code": "ILS",
       "name": "شيكل إسرائيلي جديد",
-      "value": "16.51"
+      "value": "16.64"
     },
     {
       "code": "IMP",
       "name": "IMP",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "INR",
       "name": "روبية هندي",
-      "value": "0.5889"
+      "value": "0.584"
     },
     {
       "code": "IQD",
       "name": "دينار عراقي",
-      "value": "0.0359"
+      "value": "0.0357"
     },
     {
       "code": "IRR",
@@ -368,67 +368,67 @@
     {
       "code": "ISK",
       "name": "كرونة أيسلندية",
-      "value": "0.4321"
+      "value": "0.4298"
     },
     {
       "code": "JEP",
       "name": "JEP",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "JMD",
       "name": "دولار جامايكي",
-      "value": "0.344"
+      "value": "0.3418"
     },
     {
       "code": "JOD",
       "name": "دينار أردني",
-      "value": "76.74"
+      "value": "76.27"
     },
     {
       "code": "JPY",
       "name": "ين ياباني",
-      "value": "0.3408"
+      "value": "0.3372"
     },
     {
       "code": "KES",
       "name": "شلن كينيي",
-      "value": "0.4179"
+      "value": "0.4155"
     },
     {
       "code": "KGS",
       "name": "سوم قيرغستاني",
-      "value": "0.622"
+      "value": "0.6183"
     },
     {
       "code": "KHR",
       "name": "رييال كمبودي",
-      "value": "0.0134"
+      "value": "0.0133"
     },
     {
       "code": "KID",
       "name": "KID",
-      "value": "35.99"
+      "value": "35.86"
     },
     {
       "code": "KMF",
       "name": "فرنك جزر القمر",
-      "value": "0.1204"
+      "value": "0.1196"
     },
     {
       "code": "KRW",
       "name": "وون كوريا الجنوبية",
-      "value": "0.041"
+      "value": "0.0407"
     },
     {
       "code": "KYD",
       "name": "دولار جزر كيمن",
-      "value": "65.29"
+      "value": "64.89"
     },
     {
       "code": "KZT",
       "name": "تينغ كازاخستاني",
-      "value": "0.1192"
+      "value": "0.1191"
     },
     {
       "code": "LAK",
@@ -443,57 +443,57 @@
     {
       "code": "LKR",
       "name": "روبية سريلانكية",
-      "value": "0.1634"
+      "value": "0.1625"
     },
     {
       "code": "LRD",
       "name": "دولار ليبيري",
-      "value": "0.3307"
+      "value": "0.3297"
     },
     {
       "code": "LSL",
       "name": "لوتي ليسوتو",
-      "value": "3.13"
+      "value": "3.11"
     },
     {
       "code": "LYD",
       "name": "دينار ليبي",
-      "value": "8.39"
+      "value": "8.35"
     },
     {
       "code": "MAD",
       "name": "درهم مغربي",
-      "value": "5.40"
+      "value": "5.37"
     },
     {
       "code": "MDL",
       "name": "ليو مولدوفي",
-      "value": "2.95"
+      "value": "2.93"
     },
     {
       "code": "MGA",
       "name": "أرياري مدغشقر",
-      "value": "0.0118"
+      "value": "0.0117"
     },
     {
       "code": "MKD",
       "name": "دينار مقدوني",
-      "value": "0.9711"
+      "value": "0.9652"
     },
     {
       "code": "MMK",
       "name": "كيات ميانمار",
-      "value": "0.0259"
+      "value": "0.0257"
     },
     {
       "code": "MNT",
       "name": "توغروغ منغولي",
-      "value": "0.0152"
+      "value": "0.0151"
     },
     {
       "code": "MOP",
       "name": "باتاكا ماكاوي",
-      "value": "6.74"
+      "value": "6.70"
     },
     {
       "code": "MRU",
@@ -503,42 +503,42 @@
     {
       "code": "MUR",
       "name": "روبية موريشيوسية",
-      "value": "1.16"
+      "value": "1.15"
     },
     {
       "code": "MVR",
       "name": "روفيه جزر المالديف",
-      "value": "3.52"
+      "value": "3.50"
     },
     {
       "code": "MWK",
       "name": "كواشا مالاوي",
-      "value": "0.0312"
+      "value": "0.031"
     },
     {
       "code": "MXN",
       "name": "بيزو مكسيكي",
-      "value": "2.76"
+      "value": "2.75"
     },
     {
       "code": "MYR",
       "name": "رينغيت ماليزي",
-      "value": "13.19"
+      "value": "13.09"
     },
     {
       "code": "MZN",
       "name": "متكال موزمبيقي",
-      "value": "0.8541"
+      "value": "0.8488"
     },
     {
       "code": "NAD",
       "name": "دولار ناميبي",
-      "value": "3.13"
+      "value": "3.11"
     },
     {
       "code": "NGN",
       "name": "نايرا نيجيري",
-      "value": "0.0397"
+      "value": "0.0396"
     },
     {
       "code": "NIO",
@@ -548,117 +548,117 @@
     {
       "code": "NOK",
       "name": "كرونة نرويجية",
-      "value": "5.53"
+      "value": "5.51"
     },
     {
       "code": "NPR",
       "name": "روبية نيبالي",
-      "value": "0.3681"
+      "value": "0.365"
     },
     {
       "code": "NZD",
       "name": "دولار نيوزيلندي",
-      "value": "29.53"
+      "value": "29.32"
     },
     {
       "code": "OMR",
       "name": "ريال عماني",
-      "value": "141.50"
+      "value": "140.65"
     },
     {
       "code": "PAB",
       "name": "بالبوا بنمي",
-      "value": "54.41"
+      "value": "54.08"
     },
     {
       "code": "PEN",
       "name": "سول بيروفي",
-      "value": "15.64"
+      "value": "15.55"
     },
     {
       "code": "PGK",
       "name": "كينا بابوا غينيا الجديدة",
-      "value": "11.85"
+      "value": "11.87"
     },
     {
       "code": "PHP",
       "name": "بيزو فلبيني",
-      "value": "0.8532"
+      "value": "0.8468"
     },
     {
       "code": "PKR",
       "name": "روبية باكستاني",
-      "value": "0.1966"
+      "value": "0.1954"
     },
     {
       "code": "PLN",
       "name": "زلوتي بولندي",
-      "value": "13.26"
+      "value": "13.24"
     },
     {
       "code": "PYG",
       "name": "غواراني باراغواي",
-      "value": "0.0084"
+      "value": "0.0085"
     },
     {
       "code": "QAR",
       "name": "ريال قطري",
-      "value": "14.95"
+      "value": "14.86"
     },
     {
       "code": "RON",
       "name": "ليو روماني",
-      "value": "11.10"
+      "value": "11.03"
     },
     {
       "code": "RSD",
       "name": "دينار صربي",
-      "value": "0.5043"
+      "value": "0.5014"
     },
     {
       "code": "RUB",
       "name": "روبل روسي",
-      "value": "0.6606"
+      "value": "0.6533"
     },
     {
       "code": "RWF",
       "name": "فرنك رواندي",
-      "value": "0.0367"
+      "value": "0.0365"
     },
     {
       "code": "SBD",
       "name": "دولار جزر سليمان",
-      "value": "6.76"
+      "value": "6.71"
     },
     {
       "code": "SCR",
       "name": "روبية سيشيلية",
-      "value": "3.83"
+      "value": "3.84"
     },
     {
       "code": "SDG",
       "name": "جنيه سوداني",
-      "value": "0.1197"
+      "value": "0.1204"
     },
     {
       "code": "SEK",
       "name": "كرونة سويدية",
-      "value": "5.28"
+      "value": "5.25"
     },
     {
       "code": "SGD",
       "name": "دولار سنغافوري",
-      "value": "42.14"
+      "value": "41.86"
     },
     {
       "code": "SHP",
       "name": "جنيه سانت هيلين",
-      "value": "70.96"
+      "value": "70.47"
     },
     {
       "code": "SLE",
       "name": "ليون سيراليوني",
-      "value": "2.37"
+      "value": "2.35"
     },
     {
       "code": "SLL",
@@ -668,12 +668,12 @@
     {
       "code": "SOS",
       "name": "شلن صومالي",
-      "value": "0.0953"
+      "value": "0.0946"
     },
     {
       "code": "SRD",
       "name": "دولار سورينامي",
-      "value": "1.46"
+      "value": "1.45"
     },
     {
       "code": "SSP",
@@ -683,17 +683,17 @@
     {
       "code": "STN",
       "name": "دوبرا ساو تومي وبرينسيبي",
-      "value": "2.42"
+      "value": "2.40"
     },
     {
       "code": "SYP",
       "name": "ليرة سورية",
-      "value": "0.4467"
+      "value": "0.4441"
     },
     {
       "code": "SZL",
       "name": "ليلانجيني سوازيلندي",
-      "value": "3.13"
+      "value": "3.11"
     },
     {
       "code": "THB",
@@ -703,52 +703,52 @@
     {
       "code": "TJS",
       "name": "سوموني طاجيكستاني",
-      "value": "5.86"
+      "value": "5.82"
     },
     {
       "code": "TMT",
       "name": "مانات تركمانستان",
-      "value": "15.55"
+      "value": "15.45"
     },
     {
       "code": "TND",
       "name": "دينار تونسي",
-      "value": "17.70"
+      "value": "17.59"
     },
     {
       "code": "TOP",
       "name": "بانغا تونغا",
-      "value": "22.42"
+      "value": "22.25"
     },
     {
       "code": "TTD",
       "name": "دولار ترينداد وتوباغو",
-      "value": "8.04"
+      "value": "8.01"
     },
     {
       "code": "TVD",
       "name": "TVD",
-      "value": "35.99"
+      "value": "35.86"
     },
     {
       "code": "TWD",
       "name": "دولار تايواني",
-      "value": "1.65"
+      "value": "1.64"
     },
     {
       "code": "TZS",
       "name": "شلن تنزاني",
-      "value": "0.0203"
+      "value": "0.0202"
     },
     {
       "code": "UAH",
       "name": "هريفنيا أوكراني",
-      "value": "1.21"
+      "value": "1.20"
     },
     {
       "code": "UGX",
       "name": "شلن أوغندي",
-      "value": "0.0132"
+      "value": "0.0129"
     },
     {
       "code": "UYU",
@@ -763,7 +763,7 @@
     {
       "code": "VES",
       "name": "بوليفار فنزويلي",
-      "value": "0.0585"
+      "value": "0.058"
     },
     {
       "code": "VND",
@@ -773,67 +773,67 @@
     {
       "code": "VUV",
       "name": "فاتو فانواتو",
-      "value": "0.4461"
+      "value": "0.4438"
     },
     {
       "code": "WST",
       "name": "تالا ساموا",
-      "value": "19.44"
+      "value": "19.27"
     },
     {
       "code": "XAF",
       "name": "فرنك وسط أفريقي",
-      "value": "0.0903"
+      "value": "0.0897"
     },
     {
       "code": "XCD",
       "name": "دولار شرق الكاريبي",
-      "value": "20.15"
+      "value": "20.03"
     },
     {
       "code": "XCG",
       "name": "غيلدر كاريبي",
-      "value": "30.40"
+      "value": "30.21"
     },
     {
       "code": "XDR",
       "name": "حقوق السحب الخاصة",
-      "value": "72.87"
+      "value": "72.61"
     },
     {
       "code": "XOF",
       "name": "فرنك غرب أفريقي",
-      "value": "0.0903"
+      "value": "0.0897"
     },
     {
       "code": "XPF",
       "name": "فرنك سي إف بي",
-      "value": "0.4965"
+      "value": "0.4929"
     },
     {
       "code": "YER",
       "name": "ريال يمني",
-      "value": "0.2299"
+      "value": "0.2284"
     },
     {
       "code": "ZAR",
       "name": "راند جنوب أفريقيا",
-      "value": "3.13"
+      "value": "3.11"
     },
     {
       "code": "ZMW",
       "name": "كواشا زامبي",
-      "value": "2.60"
+      "value": "2.58"
     },
     {
       "code": "ZWG",
       "name": "ذهب زيمبابوي",
-      "value": "2.06"
+      "value": "2.03"
     },
     {
       "code": "ZWL",
       "name": "دولار زمبابوي 2009",
-      "value": "2.06"
+      "value": "2.03"
     }
   ],
   "base": "EGP",
