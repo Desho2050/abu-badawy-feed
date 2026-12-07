@@ -1,0 +1,69 @@
+name: مزامنة فرص العمل
+
+# يجلب فرص العمل من WUZZUF (أكبر لوحة توظيف مصرية) ويكتبها في جدول items
+# (قسم jobs)، ثم ينشر data/sections/jobs.json في نفس التشغيل.
+# المزامنة كل 30 دقيقة (الوظائف لا تتغير بسرعة ك новостей).
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "طباعة ما سيُكتب دون الكتابة في القاعدة"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: جلب فرص العمل وكتابتها في items
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          node .github/scripts/sync-jobs.mjs $ARGS
+
+      - name: توليد data/*.json من القاعدة
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: node .github/scripts/publish.mjs
+        env:
+          DATA_DIR: data
+
+      - name: commit ودفع إن تغيّر المحتوى
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          set -euo pipefail
+          git config user.name "abubadawy-publisher[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "لا تغييرات في data — لا حاجة إلى commit."
+            exit 0
+          fi
+          git commit -m "content: jobs sync (${{ github.run_number }})"
+          pushed=false
+          for try in 1 2 3; do
+            if git push; then pushed=true; break; fi
+            echo "الدفع رفض (${try}/3) — rebase ثم إعادة المحاولة"
+            git pull --rebase --autostash -X theirs origin main
+            sleep $((try * 5))
+          done
+          if [ "$pushed" != true ]; then
+            echo "فشل الدفع بعد ثلاث محاولات" >&2
+            exit 1
+          fi
