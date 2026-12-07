@@ -1,0 +1,57 @@
+name: Run results breaking migration
+
+on:
+  workflow_dispatch:
+    # Allows manual triggering from the Actions tab
+
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Create migration script
+        run: |
+          cat > /tmp/migrate.mjs <<'MIGRATE'
+          const url = process.env.SUPABASE_URL;
+          const key = process.env.SUPABASE_SERVICE_KEY;
+          const headers = {
+            'apikey': key,
+            'Authorization': 'Bearer ' + key,
+            'Content-Type': 'application/json',
+            'Prefer': 'return=minimal'
+          };
+
+          (async () => {
+            console.log('Updating results section to enable breaking news...');
+            const updateRes = await fetch(url + '/rest/v1/sections?id=eq.results', {
+              method: 'PATCH',
+              headers,
+              body: JSON.stringify({
+                allow_breaking: true,
+                notify_default: true
+              })
+            });
+            console.log('Update status:', updateRes.status, await updateRes.text());
+
+            console.log('Verifying results section...');
+            const verifyRes = await fetch(url + '/rest/v1/sections?id=eq.results&select=id,title,notify_default,allow_breaking', {
+              headers: { 'apikey': key, 'Authorization': 'Bearer ' + key }
+            });
+            const section = await verifyRes.json();
+            console.log('Section:', JSON.stringify(section));
+
+            if (section.length > 0) {
+              console.log('✅ allow_breaking:', section[0].allow_breaking);
+              console.log('✅ notify_default:', section[0].notify_default);
+            }
+          })();
+          MIGRATE
+          node /tmp/migrate.mjs
+      - name: Verify migration result
+        run: |
+          echo "Migration script completed. Check the Actions log for details."
