@@ -10,9 +10,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Run SQL migration via REST API
+      - name: Create migration script
         run: |
-          node -e "
+          cat > /tmp/migrate.mjs <<'MIGRATE'
           const url = process.env.SUPABASE_URL;
           const key = process.env.SUPABASE_SERVICE_KEY;
           const headers = {
@@ -23,29 +23,25 @@ jobs:
           };
 
           (async () => {
-            // 1. Update the local_news section metadata
             console.log('Updating local_news section...');
             const updateRes = await fetch(url + '/rest/v1/sections?id=eq.local_news', {
               method: 'PATCH',
               headers,
               body: JSON.stringify({
                 subtitle: 'أحدث أخبار مصر من الصحف والجرائد المصرية: اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو — مع صورة الخبر واسم المصدر',
-                note: 'يملؤه .github/scripts/sync-news.mjs آليًا من خلاصات الصحف المصرية: اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو، ومن البوابة الرسمية kfs.gov.eg. البطاقة عنوان وملخّص قصير وصورة ورابط للمصدر، لا متن منقول. العناصر الآلية يبدأ slug بالبادئة rss-؛ العناصر اليدوية لا يمسّها المزامن.',
+                note: 'يملؤه .github/scripts/sync-news.mjs آليًا من خلاصات الصحف Egyptian: اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو، ومن البوابة الرسمية kfs.gov.eg. البطاقة عنوان وملخّص قصير وصورة ورابط للمصدر، لا متن منقول. العناصر الآلية يبدأ slug بالبادئة rss-؛ العناصر اليدوية لا يمسّها المزامن.',
                 notify_default: true,
                 allow_breaking: true
               })
-            );
+            });
             console.log('Update status:', updateRes.status, await updateRes.text());
 
-            // 2. Verify the update
             console.log('Verifying section...');
             const verifyRes = await fetch(url + '/rest/v1/sections?id=eq.local_news&select=id,subtitle,notify_default,allow_breaking', {
               headers: { 'apikey': key, 'Authorization': 'Bearer ' + key }
             });
-            const section = await verifyRes.json();
-            console.log('Section updated:', JSON.stringify(section, null, 2));
+            console.log('Section:', JSON.stringify(await verifyRes.json()));
 
-            // 3. Clean up old non-Egyptian RSS items
             console.log('Fetching local_news items...');
             const itemsRes = await fetch(url + '/rest/v1/items?section_id=eq.local_news&select=id,slug,source_name,tags', {
               headers: { 'apikey': key, 'Authorization': 'Bearer ' + key }
@@ -55,13 +51,13 @@ jobs:
 
             const allowedSources = new Set(['اليوم السابع', 'الشروق', 'مصراوي', 'صدى البلد', 'الدستور', 'فيتو', 'البوابة الرسمية لمحافظة كفر الشيخ']);
             const toDelete = items.filter(item => {
-              if (!item.slug?.startsWith('rss-')) return false;
+              if (!item.slug || !item.slug.startsWith('rss-')) return false;
               if (allowedSources.has(item.source_name)) return false;
               if (Array.isArray(item.tags) && item.tags.includes('NewsAPI')) return false;
               return true;
             }).map(item => item.id);
 
-            console.log('Items to delete (non-Egyptian RSS):', toDelete.length);
+            console.log('Items to delete:', toDelete.length);
             if (toDelete.length > 0) {
               const deleteRes = await fetch(url + '/rest/v1/items?id=in.(' + toDelete.join(',') + ')', {
                 method: 'DELETE',
@@ -70,7 +66,6 @@ jobs:
               console.log('Delete status:', deleteRes.status, await deleteRes.text());
             }
 
-            // 4. Final verification
             console.log('Final verification...');
             const countRes = await fetch(url + '/rest/v1/items?section_id=eq.local_news&slug=like.rss-%&select=source_name', {
               headers: { 'apikey': key, 'Authorization': 'Bearer ' + key }
@@ -78,6 +73,7 @@ jobs:
             const remaining = await countRes.json();
             const sourceCounts = {};
             remaining.forEach(item => { sourceCounts[item.source_name] = (sourceCounts[item.source_name] || 0) + 1; });
-            console.log('Remaining items by source:', JSON.stringify(sourceCounts, null, 2));
+            console.log('Remaining items by source:', JSON.stringify(sourceCounts));
           })();
-          "
+          MIGRATE
+          node /tmp/migrate.mjs
