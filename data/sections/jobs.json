@@ -13,8 +13,14 @@
       "imageCredit": "شعار Hyde Park",
       "body": "<p>Hyde Park Developments / (Tawny Compound /Clubhouse - 6 of October) is currently hiring \"Front Desk\". Answer phones and operate a switchboard. Route calls to specific people. Answer inquiries about company. Greet visitors warmly and make sure they are comfortable. Call persons waiting for visitor and book them a room to meet in. Schedule meetings and conference rooms.</p>",
       "link": "https://wuzzuf.net/jobs/p/0ad85e35-2540-4354-8e72-87fa6f868372-Front-Desk-Executive-6-October---Outsource-Hyde-Park-Giza-Egypt",
-      "source": "WUZZUF",
-      "tags": ["وظائف", "خدمة العملاء"],
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/0ad85e35-2540-4354-8e72-87fa6f868372-Front-Desk-Executive-6-October---Outsource-Hyde-Park-Giza-Egypt"
+      },
+      "tags": [
+        "وظائف",
+        "خدمة العملاء"
+      ],
       "fields": {
         "الجهة": "Hyde Park Developments",
         "المجال": "خدمة العملاء",
@@ -35,8 +41,14 @@
       "imageCredit": "شعار Zamil Steel",
       "body": "<p>Lead, develop and mentor the production team. Plan and prioritize operations to ensure maximum performance and minimum delay. Monitor the production processes and adjust schedules as needed. Prepare and submit status and performance reports.</p>",
       "link": "https://wuzzuf.net/jobs/p/7bf5d4ce-e63a-42b4-9618-8b3ac74cf6aa-Production-Planning-Control-Engineer-Zamil-Steel-Buildings-Co-Giza-Egypt",
-      "source": "WUZZUF",
-      "tags": ["مهندس", "إنتاج"],
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/7bf5d4ce-e63a-42b4-9618-8b3ac74cf6aa-Production-Planning-Control-Engineer-Zamil-Steel-Buildings-Co-Giza-Egypt"
+      },
+      "tags": [
+        "مهندس",
+        "إنتاج"
+      ],
       "fields": {
         "الجهة": "Zamil Steel Buildings Co",
         "المجال": "هندسة الإنتاج",
@@ -57,8 +69,14 @@
       "imageCredit": "شعار Bouri Group",
       "body": "<p>Receive and assist customers at the service center, ensuring a professional and positive customer experience. Act as the first point of contact for customers, handling inquiries and coordinating with the relevant workshop team. Accurately enter, update, and maintain financial and service-related information.</p>",
       "link": "https://wuzzuf.net/jobs/p/46d42100-4d88-4138-8758-38d70ffe0639-Service-Center-Receptionist---Data-Entry-Operator-Bouri-Group-Cairo-Egypt",
-      "source": "WUZZUF",
-      "tags": ["استقبال", "Data Entry"],
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/46d42100-4d88-4138-8758-38d70ffe0639-Service-Center-Receptionist---Data-Entry-Operator-Bouri-Group-Cairo-Egypt"
+      },
+      "tags": [
+        "استقبال",
+        "Data Entry"
+      ],
       "fields": {
         "الجهة": "Bouri Group",
         "المجال": "خدمة العملاء",
@@ -79,8 +97,14 @@
       "imageCredit": "شعار OWORKERS",
       "body": "<p>OWORKERS is a global multilingual outsourcing company hiring Italian-speaking Back Office Agent. Work location: On-Site in Maadi. Responsibilities include handling customer inquiries through designated communication channels (90% tickets + 10% calls), communicating effectively with Italian-speaking customers, and investigating customer concerns.</p>",
       "link": "https://wuzzuf.net/jobs/p/9561a7f4-5ae2-4e3f-a076-288ad44c1d05-Italian-Back-Office-Agent-oworkers-Cairo-Egypt",
-      "source": "WUZZUF",
-      "tags": ["Office", "إيطالية"],
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/9561a7f4-5ae2-4e3f-a076-288ad44c1d05-Italian-Back-Office-Agent-oworkers-Cairo-Egypt"
+      },
+      "tags": [
+        "Office",
+        "إيطالية"
+      ],
       "fields": {
         "الجهة": "OWORKERS",
         "المجال": "Office",
@@ -101,8 +125,14 @@
       "imageCredit": "شعار Abdelaziz elsallab",
       "body": "<p>Collaborate with clients to understand their kitchen needs and preferences, delivering tailored design solutions. Develop detailed kitchen layouts and technical drawings using CAD software. Present design concepts and proposals to clients, and coordinate with production and installation teams to ensure seamless execution of kitchen projects.</p>",
       "link": "https://wuzzuf.net/jobs/p/717c35fe-f401-4ab2-8232-363b7f201b5c-Sales-Managerkitchens-dressing-Abdelaziz-elsallab-Cairo-Egypt",
-      "source": "WUZZUF",
-      "tags": ["مبيعات", "ديكور"],
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/717c35fe-f401-4ab2-8232-363b7f201b5c-Sales-Managerkitchens-dressing-Abdelaziz-elsallab-Cairo-Egypt"
+      },
+      "tags": [
+        "مبيعات",
+        "ديكور"
+      ],
       "fields": {
         "الجهة": "Abdelaziz elsallab",
         "المجال": "مبيعات",

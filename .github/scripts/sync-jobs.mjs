@@ -94,7 +94,7 @@ function blockField(block, names) {
 }
 
 function parseDate(value) {
-  const raw = String(value || '').trim();
+  const raw = String(value || '').replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1').trim();
   const time = Date.parse(raw);
   if (!Number.isNaN(time)) return new Date(time).toISOString();
   return null;
