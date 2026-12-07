@@ -197,3 +197,176 @@ main { padding: 20px 0 40px; }
 }
 .ab-media { aspect-ratio: 16 / 9; }
 .ab-media-audio { width: 100%; margin-top: 6px; }
+
+/* ── Job filter bar ──────────────────────────────────────────────────────── */
+.job-filter-bar {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  margin: 0 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  font-size: .85rem;
+}
+
+.job-filter-bar .form-label {
+  color: var(--ink-soft);
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.job-filter-bar input,
+.job-filter-bar select {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-family: "Cairo", "Segoe UI", Tahoma, system-ui, sans-serif;
+  font-size: .8rem;
+  min-width: 100px;
+}
+
+.job-filter-bar input:focus,
+.job-filter-bar select:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px var(--brand-soft);
+}
+
+@media (max-width: 640px) {
+  .job-filter-bar {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .job-filter-bar .form-label {
+    min-width: 80px;
+  }
+}
+
+/* ── Job section professional styling ───────────────────────────────────── */
+.ab-section[data-ab-section="jobs"] .ab-item {
+  border-inline-start: 4px solid var(--brand);
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+}
+
+.ab-section[data-ab-section="jobs"] .ab-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.ab-section[data-ab-section="jobs"] .ab-item-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.ab-section[data-ab-section="jobs"] .ab-item-subtitle {
+  font-size: .85rem;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.ab-section[data-ab-section="jobs"] .ab-field {
+  background: var(--brand-soft);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Salary badge */
+
+/* Job type badge */
+.job-type-badge {
+  display: inline-block;
+  background: var(--brand);
+  color: #fff;
+  font-size: .7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  margin-inline-start: 8px;
+}
+
+/* Salary display */
+.job-salary {
+  font-weight: 700;
+  color: #2e7d32;
+  font-size: .9rem;
+}
+
+/* Experience badge */
+.job-experience {
+  color: var(--ink-soft);
+  font-size: .8rem;
+}
+
+/* Tags styling for jobs */
+.ab-section[data-ab-section="jobs"] .ab-tags {
+  margin-top: 4px;
+}
+
+.ab-section[data-ab-section="jobs"] .ab-tag {
+  background: var(--brand-soft);
+  border: 1px solid var(--brand);
+  color: var(--brand);
+  font-size: .7rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Filter bar improvements */
+.job-filter-bar {
+  background: linear-gradient(135deg, var(--brand-soft) 0%, var(--paper) 100%);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 0 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  font-size: .85rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.job-filter-bar .form-label {
+  color: var(--ink-soft);
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: .8rem;
+}
+
+.job-filter-bar input,
+.job-filter-bar select {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-family: "Cairo", "Segoe UI", Tahoma, system-ui, sans-serif;
+  font-size: .8rem;
+  min-width: 100px;
+  transition: border-color 0.15s ease;
+}
+
+.job-filter-bar input:focus,
+.job-filter-bar select:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px var(--brand-soft);
+}
+
+@media (max-width: 640px) {
+  .job-filter-bar {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .job-filter-bar .form-label {
+    min-width: 70px;
+  }
+  .job-filter-bar input,
+  .job-filter-bar select {
+    min-width: 80px;
+  }
+}
