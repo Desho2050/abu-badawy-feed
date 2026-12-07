@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 /*
- * مزامن الأخبار: يجلب خلاصات RSS عربية رسمية (ويستقصي NewsAPI إن وُجد مفتاحه)،
- * ويجلب أخبار محافظة كفر الشيخ من بوابتها الرسمية، ويكتب العناصر في جدول items —
+ * مزامن الأخبار: يجلب خلاصات RSS عربية رسمية، وأخرى من الصحف والجرائد المصرية
+ * (اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو) لأخبار مصر، وأخبار
+ * محافظة كفر الشيخ من بوابتها الرسمية (ويستقصي NewsAPI إن وُجد مفتاحه)، ويكتب
+ * العناصر في جدول items —
  * وهي الصفوف نفسها التي تحررها اللوحة، ويولّد منها publish.mjs ملفات
  * data/sections/world_news.json و sports.json و local_news.json.
  *
@@ -56,13 +58,13 @@ const UA = 'AbuBadawyVillageApp/1.0 (content sync; GitHub Desho2050)';
 const FEED_TIMEOUT = 20000;
 const PAGE_TIMEOUT = 10000;
 const PER_FEED = 25;
-const PER_SECTION = 40;
+const PER_SECTION = 60;
 const PER_SOURCE = 12;
 /* الناشر ينشر 80 عنصرًا لكل قسم (MAX_ITEMS) بترتيب sort_order ثم التاريخ، والعناصر
    اليدوية sort_order فيها أكبر فتسبق دائمًا — فالسقف هنا يترك لها متنفسًا. */
-const KEEP_PER_SECTION = 60;
+const KEEP_PER_SECTION = 80;
 const MAX_AGE_HOURS = 96;
-const OG_LIMIT = 12;
+const OG_LIMIT = 24;
 
 /* خلاصات عربية رسمية، محققة الفتح في 2026-10-04 (كلها 200 وعنصرها مطلق https).
    «سكاي نيوز» و«الجزيرة» تخلطان الرياضة بالعالم، فيُحوَّل ما مساره رياضي إلى قسم الرياضة. */
@@ -80,6 +82,24 @@ const FEEDS = [
 
 const ALL_SPORT_HOSTS = new Set(['www.arriyadiyah.com', 'arriyadiyah.com']);
 
+/* صحفٌ وجرائد مصرية: خلاصات RSS تنشرها مواقعها للاستهلاك الآلي. اليوم السابع يردّ
+   قائمةً فارغة إن طُلب بوكيل تطبيق، فيُطلب بوكيل متصفح عادي — وهو المسار الذي يفتحه
+   القارئ بنفسه. البطاقة عنوانٌ وملخّصٌ قصير وصورةٌ ورابطٌ إلى الخبر عند صاحبه. */
+const EGYPTIAN_LOCAL_FEEDS = [
+  { section: 'local_news', name: 'اليوم السابع', key: 'youm7-breaking', category: 'عاجل', ua: 'Mozilla/5.0', url: 'https://www.youm7.com/rss/SectionRss?SectionID=65' },
+  { section: 'local_news', name: 'اليوم السابع', key: 'youm7-governorates', category: 'محافظات', ua: 'Mozilla/5.0', url: 'https://www.youm7.com/rss/SectionRss?SectionID=296' },
+  { section: 'local_news', name: 'اليوم السابع', key: 'youm7-reports', category: 'تقارير مصرية', ua: 'Mozilla/5.0', url: 'https://www.youm7.com/rss/SectionRss?SectionID=97' },
+  { section: 'local_news', name: 'الشروق', key: 'shorouk', category: 'مصر', url: 'https://www.shorouknews.com/egypt/rss' },
+  { section: 'local_news', name: 'مصراوي', key: 'masrawy', category: 'مصر', url: 'https://www.masrawy.com/rss/feed/35/مصر' },
+  { section: 'local_news', name: 'صدى البلد', key: 'elbalad', category: 'أخبار مصر', url: 'https://www.elbalad.news/rss.aspx' },
+  { section: 'local_news', name: 'الدستور', key: 'dostor', category: 'أخبار مصر', url: 'https://www.dostor.org/rss' },
+  { section: 'local_news', name: 'فيتو', key: 'vetogate', category: 'أخبار مصر', url: 'https://www.vetogate.com/rss/' }
+];
+
+/* سقفٌ لكل تغذيةٍ مصرية لا لكل اسم صحيفة: اليوم السابع وحده ثلاث تغذيات، فلا
+   تبتلع إحداها القسم ولا يغيب اسم صحيفةٍ أخرى من أعلى الشاشة. */
+const LOCAL_PER_FEED = 8;
+
 /* ── أخبار المحافظة: كلماتها ومصادرها ─────────────────────────────────────── */
 
 /* البوابة الرسمية لمحافظة كفر الشيخ: صفحة «أخبار المحافظة» قائمةٌ ثابتة البنية
@@ -94,6 +114,36 @@ const OFFICIAL_LOCAL = {
   maxAgeHours: 24 * 180,
   perPage: 12
 };
+
+/* مصادر قسم «أخبار محلية» بعد التحويل إلى الصحف المصرية: ما كتبه مزامنٌ غير هذه
+   القائمة يُحذف من القسم في الجولة التالية، فلا يبقى خبرٌ من وكالة أجنبية. */
+const LOCAL_SOURCE_NAMES = new Set([
+  ...EGYPTIAN_LOCAL_FEEDS.map((feed) => feed.name),
+  'البوابة الرسمية لمحافظة كفر الشيخ',
+  'NewsAPI (كفر الشيخ)'
+]);
+
+/* أخبار مصر: الصحف المصرية تخلط المحلي بالعالمي في خلاصتها العامة، فيُقبل الخبر
+   الذي يذكر مصر أو إحدى محافظاتها أو مؤسساتها. المراد «أخبار محلية» لا نسخةً ثانية
+   من «أخبار عالمية». */
+const EGYPT_TERMS = [
+  'مصر', 'المصري', 'المصرية', 'القاهرة', 'الإسكندرية', 'الجيزة', 'الدقهلية',
+  'الشرقية', 'القليوبية', 'كفر الشيخ', 'كفرالشيخ', 'الغربية', 'المنوفية', 'البحيرة',
+  'الإسماعيلية', 'بورسعيد', 'السويس', 'سيناء', 'بني سويف', 'الفيوم', 'المنيا',
+  'أسيوط', 'سوهاج', 'قنا', 'الأقصر', 'أسوان', 'البحر الأحمر', 'الوادي الجديد',
+  'مطروح', 'دمياط', 'طنطا', 'الزقازيق', 'المنصورة', 'دمنهور', 'بنها', 'حلوان',
+  'العلمين', 'رأس الحكمة', 'السيسي', 'الأزهر', 'البنك المركزي', 'البورصة المصرية',
+  'النيابة العامة', 'محافظ'
+].map(normalizeAr);
+
+/* كلماتٌ تجعل الخبر أهمَّ من غيره في الإشعار: قرارٌ حكومي، وخدمةٌ تمسّ الناس،
+   وحادثٌ كبير. تُضاف إلى خبر المحافظة، لا تستبدله. */
+const LOCAL_IMPORTANT_WORDS = [
+  'عاجل', 'مجلس الوزراء', 'قرار جمهوري', 'الرئيس', 'السيسي', 'وزير', 'المحافظ',
+  'محافظ', 'البرلمان', 'الحكومة', 'أسعار', 'الدولار', 'البنزين', 'الكهرباء',
+  'الأرصاد', 'أمطار', 'امتحانات', 'التعليم', 'الصحة', 'حادث', 'وفاة', 'انفجار',
+  'حريق', 'إصابة', 'ضبط', 'تعيين', 'إغلاق', 'تحذير'
+];
 
 /* الكلمات: ما لا يشتبه مع كلام آخر قويّ وحده، وما يحتاج قرينة مصرية بجانبه.
    «فوه» مثلًا داخل «فوهة»، و«بيلا» داخل «بيلاطس» أو اسم إيطالي، و«الروضة» روضة
@@ -201,8 +251,11 @@ function isSport(link) {
 }
 
 function parseDate(value) {
-  const time = Date.parse(String(value || '').trim());
-  return Number.isNaN(time) ? null : new Date(time).toISOString();
+  const raw = String(value || '').trim();
+  const time = Date.parse(raw);
+  if (!Number.isNaN(time)) return new Date(time).toISOString();
+  /* اليوم السابع يكتب التاريخ عربيًا: «الإثنين، 07 ديسمبر 2026 04:55 م». */
+  return parseArabicDate(raw);
 }
 
 function slugFor(link) {
@@ -262,6 +315,28 @@ function isLocalNews(item) {
   return LOCAL_CONTEXT.some((term) => hasWord(hay, term));
 }
 
+/** هل يخص الخبرُ مصر؟ تُطبَّق على تغذيات الصحف المصرية العامة فقط. */
+function isEgyptNews(item) {
+  const hay = normalizeAr([item.title, item.summary].join(' '));
+  return EGYPT_TERMS.some((term) => hasWord(hay, term));
+}
+
+/**
+ * أهمية خبر محلي لإشعار الجوال: خبر المحافظة أولًا، ثم العاجل، ثم ما يمسّ حياة
+ * الناس اليومية (قرار، أسعار، خدمات، حادث). الترتيب يُحسب من العنصر نفسه، ولا يُخمَّن
+ * من طول العنوان. أعلى خبرين جديدين في الجولة يُعلَمان breaking، فيلتقطهما العامل
+ * الموجود في التطبيق ويُظهرهما في الإشعارات.
+ */
+function localImportance(row) {
+  const hay = normalizeAr([row.title, (row.tags || []).join(' ')].join(' '));
+  let score = 0;
+  if (/(?:^|\s)(?:عاجل|breaking)(?:\s|$)/i.test([row.title, (row.tags || []).join(' ')].join(' '))) score += 6;
+  if (LOCAL_STRONG.some((term) => hasWord(hay, term))) score += 8;
+  else if (LOCAL_WEAK.some((term) => hasWord(hay, term)) && LOCAL_CONTEXT.some((term) => hasWord(hay, term))) score += 4;
+  if (LOCAL_IMPORTANT_WORDS.some((term) => hasWord(hay, term))) score += 2;
+  return score;
+}
+
 /* ── تحليل RSS/Atom نصًا، بلا اعتماديات ───────────────────────────────────── */
 
 function blockField(block, names) {
@@ -276,8 +351,11 @@ function blockField(block, names) {
 
 function imageFrom(block) {
   const inline = (block.match(/<img[^>]+src="([^"]+)"/i) || [])[1];
+  /* مصراوي يضع الصورة في <image><url>…</url></image> لا في enclosure. */
+  const nested = (block.match(/<image[^>]*>\s*<url>([^<]+)<\/url>/i) || [])[1];
   for (const candidate of [
     blockField(block, ['media:thumbnail', 'media:content', 'enclosure', 'main_image']),
+    nested,
     inline
   ]) {
     const url = httpsUrl(candidate);
@@ -297,30 +375,51 @@ function parseFeed(text, feed) {
     if (!title || !link || !publishedAt) continue;
     if (NOW - Date.parse(publishedAt) > MAX_AGE_HOURS * 3600000) continue;
     const rawBody = blockField(block, ['content:encoded', 'description', 'content', 'summary', 'announce']);
+    /* اليوم السابع يذيّل الوصف بسطر «المصدر:…» ثم يعيد العنوان والرابط، فيُقطع
+       الذيل قبل القصّ حتى لا تظهر البطاقة مكرَّرة. */
+    const body = flat(rawBody, 1200)
+      .replace(/\s*(?:المصدر|اقرأ\s+أيضًا|اقرأ\s+أيضا|تابعنا\s+على)\s*:.*$/u, '')
+      .trim();
+    const summary = body.length > 240 ? body.slice(0, 239).trimEnd() : body;
     items.push({
       section: isSport(link) ? 'sports' : feed.section,
       sourceName: feed.name,
+      sourceKey: feed.key || feed.name,
       title,
-      summary: flat(rawBody, 240),
-      body: flat(rawBody, 1200),
+      summary,
+      body: body || title,
       image: imageFrom(block),
       link,
       publishedAt,
-      category: flat(blockField(block, ['category']), 40)
+      category: flat(blockField(block, ['category']), 40) || feed.category || ''
     });
     if (items.length >= PER_FEED) break;
   }
   return items;
 }
 
-async function fetchText(url, timeout = FEED_TIMEOUT) {
+async function fetchText(url, timeout = FEED_TIMEOUT, ua = UA) {
   const res = await fetch(url, {
     redirect: 'follow',
     signal: AbortSignal.timeout(timeout),
-    headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*' }
+    headers: { 'User-Agent': ua, Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*' }
   });
   if (!res.ok) throw new Error('HTTP ' + res.status);
   return res.text();
+}
+
+/** خلاصةٌ بمحاولةٍ ثانية: انقطاعٌ عابر في Cloudflare لا يُسقط القسم كلّه. */
+async function fetchFeed(url, ua = UA) {
+  try {
+    return await fetchText(url, FEED_TIMEOUT, ua);
+  } catch (first) {
+    await new Promise((resolve) => setTimeout(resolve, 1500));
+    try {
+      return await fetchText(url, FEED_TIMEOUT, ua);
+    } catch {
+      throw first;
+    }
+  }
 }
 
 /* ── NewsAPI اختياري ومقنَّن: الخطة المجانية 100 طلب/يوم ─────────────────── */
@@ -368,7 +467,8 @@ async function fetchNewsApi(source) {
       image: httpsUrl(article.urlToImage),
       link,
       publishedAt,
-      category: ''
+      /* وسمٌ داخلي يميّز عناصر NewsAPI عن خلاصات الصحف، فلا يحذفها تنظيف المصادر. */
+      category: source.section === 'local_news' ? 'NewsAPI' : ''
     };
   }).filter((item) => item.title && item.link && item.publishedAt && !/^\[Removed\]$/i.test(item.title));
 }
@@ -383,13 +483,22 @@ const AR_MONTHS = {
 };
 
 function parseArabicDate(text) {
-  const raw = normalizeAr(text).replace(/,/g, ' ').trim();
-  const parts = raw.match(/^(\d{1,2})\s+(\S+)\s+(\d{4})$/);
+  const raw = normalizeAr(text)
+    .replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)))
+    .replace(/[،,]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  /* يقبل «29 يونيو, 2026» (البوابة) و«الإثنين، 07 ديسمبر 2026 04:55 م» (اليوم السابع). */
+  const parts = raw.match(/(\d{1,2})\s+(\S+)\s+(\d{4})(?:\s+(\d{1,2}):(\d{2})\s*(ص|م)?)?/);
   const month = parts && AR_MONTHS[parts[2]];
-  if (!parts || !month) return parseDate(text);
-  /* ظهر UTC: تاريخ بلا ساعة، والتوقيت المحلي للموقع مصري (UTC+3)، فلو بُني على
-     منتصف الليل لأصبح الخبر «أمس» قبل الفجر حسب مكان القارئ. */
-  return new Date(Date.UTC(Number(parts[3]), month - 1, Number(parts[1]), 12, 0, 0)).toISOString();
+  if (!parts || !month) return null;
+  let hour = parts[4] ? Number(parts[4]) : 12;
+  const minute = parts[5] ? Number(parts[5]) : 0;
+  if (parts[6] === 'م' && hour < 12) hour += 12;
+  if (parts[6] === 'ص' && hour === 12) hour = 0;
+  if (hour > 23 || minute > 59) return null;
+  /* توقيت القاهرة UTC+2 شتاءً؛ فرقُ ساعةٍ صيفًا لا يغيّر ترتيبَ الأخبار. */
+  return new Date(Date.UTC(Number(parts[3]), month - 1, Number(parts[1]), hour - 2, minute)).toISOString();
 }
 
 /**
@@ -533,9 +642,9 @@ function rowFor(item) {
     source_url: item.link,
     tags: item.category ? [item.category] : [],
     fields: {},
-    breaking: item.section === 'local_news' && /(?:^|[\s:：])(?:عاجل|breaking)(?:\s|$)/i.test(
-      [item.title, item.category].join(' ')
-    ),
+    /* العاجل يُحسب في writeSection من العناصر الجديدة وحدها (أعلى خبرين أهميةً)،
+       فلا يتحوّل كل خبرٍ جديد إلى إشعار. */
+    breaking: false,
     status: 'published',
     event_date: null,
     published_at: item.publishedAt,
@@ -564,17 +673,24 @@ async function writeSection(section, rows) {
 
   if (section === 'local_news' && !DRY) {
     const all = await rest('items', {
-      select: 'id,slug,title,subtitle',
+      select: 'id,slug,source_name,tags',
       section_id: 'eq.local_news',
       limit: '1000'
     });
-    const unrelated = (all || []).filter((row) => row.slug?.startsWith('rss-') &&
-      !isLocalNews({ title: row.title, summary: row.subtitle, category: '' })).map((row) => row.id);
+    /* بعد التحوّل إلى الصحف المصرية: كل عنصر آلي لا ينتمي إلى قائمة المصادر
+       المعتمدة يُحذف، فلا تبقى بطاقات قديمة من وكالات أجنبية في القسم. وعناصر
+       NewsAPI الاختيارية تبقى موسومةً بـ«NewsAPI» حتى لا يحذفها التنظيف. */
+    const unrelated = (all || []).filter((row) => {
+      if (!row.slug?.startsWith('rss-')) return false;
+      if (LOCAL_SOURCE_NAMES.has(row.source_name)) return false;
+      if (Array.isArray(row.tags) && row.tags.includes('NewsAPI')) return false;
+      return true;
+    }).map((row) => row.id);
     if (unrelated.length) {
       await rest('items', { id: 'in.(' + unrelated.join(',') + ')' }, {
         method: 'DELETE', headers: { Prefer: 'return=minimal' }
       });
-      console.log('  تنظيف محلي: حُذف ' + unrelated.length + ' خبرًا آليًا لا يخص المحافظة');
+      console.log('  تنظيف محلي: حُذف ' + unrelated.length + ' خبرًا آليًا من مصدر غير مصري');
     }
   }
 
@@ -597,6 +713,16 @@ async function writeSection(section, rows) {
   }
 
   if (!DRY && inserts.length) {
+    /* أهمّ خبرين جديدين في القسم المحلي يُعلَمان عاجلين، فيصلهما إشعار التطبيق
+       (WatchWorker) مرة واحدة لكل خبر. لا يُمسّ ما ثبّته المدير لأنه يُرسل في
+       التحديث لا في الإدراج. */
+    if (section === 'local_news') {
+      inserts
+        .map((row) => ({ row, score: localImportance(row) }))
+        .sort((a, b) => b.score - a.score || Date.parse(b.row.published_at) - Date.parse(a.row.published_at))
+        .slice(0, 2)
+        .forEach(({ row }) => { row.breaking = true; });
+    }
     await rest('items', {}, {
       method: 'POST',
       headers: { Prefer: 'return=minimal' },
@@ -663,17 +789,31 @@ function collect(item) {
 
 for (const feed of FEEDS) {
   try {
-    const items = parseFeed(await fetchText(feed.url), feed);
+    const items = parseFeed(await fetchFeed(feed.url, feed.ua || UA), feed);
     if (!items.length) throw new Error('لا عناصر ضمن آخر ' + MAX_AGE_HOURS + ' ساعة');
     console.log('✓ ' + feed.name.padEnd(18) + ' ' + String(items.length).padStart(3) + ' عنصرًا');
     for (const item of items) {
       collect(item);
-      /* الخبر الواحد قد يكون عالميًا ومحلّيًا معًا: ما ذكر المحافظة يُنسخ إليها. */
-      if (WANTS_LOCAL && isLocalNews(item)) collect({ ...item, section: 'local_news' });
     }
   } catch (error) {
     failedFeeds += 1;
     console.log('-- WARNING: ' + feed.name + ': ' + error.message);
+  }
+}
+
+if (WANTS_LOCAL) {
+  for (const feed of EGYPTIAN_LOCAL_FEEDS) {
+    try {
+      const items = parseFeed(await fetchFeed(feed.url, feed.ua || UA), feed);
+      if (!items.length) throw new Error('لا عناصر في الخلاصة');
+      const local = items.filter(isEgyptNews);
+      console.log('✓ ' + feed.name.padEnd(18) + ' ' + String(local.length).padStart(3) +
+        ' عنصرًا مصريًا من ' + items.length + '  ⟨' + feed.category + '⟩');
+      for (const item of local) collect(item);
+    } catch (error) {
+      failedFeeds += 1;
+      console.log('-- WARNING: ' + feed.name + ' (' + feed.category + '): ' + error.message);
+    }
   }
 }
 
@@ -717,15 +857,17 @@ if (NEWS_API_KEY && !SKIP_NEWSAPI) {
 
 const planned = new Map(SECTIONS.map((section) => [section, []]));
 for (const item of byKey.values()) planned.get(item.section).push(item);
-for (const items of planned.values()) {
+for (const [section, items] of planned) {
   items.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
   /* سقف لكل مصدر حتى لا يبتلع مصدرٌ واحد القسم: قريةٌ تقرأ أصواتًا عدة. */
   const kept = [];
   const perSource = new Map();
+  const cap = section === 'local_news' ? LOCAL_PER_FEED : PER_SOURCE;
   for (const item of items) {
-    const used = perSource.get(item.sourceName) || 0;
-    if (used >= PER_SOURCE) continue;
-    perSource.set(item.sourceName, used + 1);
+    const key = item.sourceKey || item.sourceName;
+    const used = perSource.get(key) || 0;
+    if (used >= cap) continue;
+    perSource.set(key, used + 1);
     kept.push(item);
     if (kept.length >= PER_SECTION) break;
   }

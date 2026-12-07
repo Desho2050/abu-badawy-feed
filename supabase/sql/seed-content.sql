@@ -53,7 +53,7 @@ values ('village_news', 'أخبار القرية', null, 'newspaper', 'list', 'j
 on conflict (id) do nothing;
 insert into public.sections (id, title, subtitle, icon, layout, source_kind, feed_url, item_selector,
                              headers, sort_order, enabled, show_on_home, notify_default, allow_breaking, items_source, note)
-values ('local_news', 'أخبار محلية', 'أخبار المحافظة: البوابة الرسمية وخلاصات الوكالات، مع ذكر المصدر لكل خبر', 'place', 'list', 'json', null, null, '{}'::jsonb, 45, true, true, true, true, 'admin', 'يملؤه .github/scripts/sync-news.mjs آليًا: البوابة الرسمية kfs.gov.eg + بحث NewsAPI بكلمات المحافظة + فلتر على الخلاصات العربية الموجودة. البطاقة عنوان وملخّص قصير ورابط للمصدر، لا متن منقول. العناصر الآلية يبدأ slug بالبادئة rss-؛ العناصر اليدوية لا يمسّها المزامن.')
+values ('local_news', 'أخبار محلية', 'أحدث أخبار مصر من الصحف والجرائد المصرية: اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو — مع صورة الخبر واسم المصدر', 'place', 'list', 'json', null, null, '{}'::jsonb, 45, true, true, true, true, 'admin', 'يملؤه .github/scripts/sync-news.mjs آليًا من خلاصات الصحف المصرية: اليوم السابع، الشروق، مصراوي، صدى البلد، الدستور، فيتو، ومن البوابة الرسمية kfs.gov.eg. البطاقة عنوان وملخّص قصير وصورة ورابط للمصدر، لا متن منقول. العناصر الآلية يبدأ slug بالبادئة rss-؛ العناصر اليدوية لا يمسّها المزامن.')
 on conflict (id) do nothing;
 insert into public.sections (id, title, subtitle, icon, layout, source_kind, feed_url, item_selector,
                              headers, sort_order, enabled, show_on_home, notify_default, allow_breaking, items_source, note)
