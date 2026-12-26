@@ -27,7 +27,8 @@ export const ICONS = [
   ['memorial', 'دعاء وتذكار (memorial)'], ['train', 'قطار (train)'], ['school', 'مدرسة/نتائج (school)'],
   ['voting', 'حملة انتخابية (voting)'], ['quran', 'قرآن وتلاوات (quran)'], ['tasks', 'مهام وتذكيرات (tasks)'],
   ['matches', 'مباريات ورياضة (matches)'], ['hadith', 'حديث نبوي (hadith)'],
-  ['emergency', 'رقم نجدة (emergency)'], ['jobs', 'لوحة وظائف (jobs)'], ['fixes', 'هاتف يُصلَح (fixes)']
+  ['emergency', 'رقم نجدة (emergency)'], ['jobs', 'لوحة وظائف (jobs)'], ['fixes', 'هاتف يُصلَح (fixes)'],
+  ['mirath', 'ميزان المواريث (mirath)']
 ];
 
 export const LAYOUTS = [
@@ -47,6 +48,7 @@ export const LAYOUTS = [
   ['fixes', 'حلول موبايل بخطوات منشورة ورابط فيديو (fixes)'],
   ['quran', 'تحميل القرآن برواية وقارئ (quran) — قسم ملفٍ مولَّد'],
   ['tasks', 'مهام المستخدم وتذكيراته (tasks) — محليٌّ في جهازه، لا عناصرَ له'],
+  ['mirath', 'حاسبة المواريث (mirath) — محليةٌ في جهازه، لا عناصرَ لها'],
   ['matches', 'مباريات اليوم من كتالوج مولَّد (matches) — قسم fileٌ، لا عناصرَ له'],
   ['hadith', 'كتب الصحيحين من موزِّع الحديث (hadith) — قسم fileٌ، نصُّه لا يُخزَّن هنا'],
   ['quranRead', 'قراءةُ القرآن من نصٍّ منشور (quranRead) — قسم fileٌ، لا عناصرَ له ولا صوتَ يُخزَّن هنا']

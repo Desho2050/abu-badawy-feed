@@ -772,7 +772,7 @@ function itemEditor(draftIn, ctx, onDone) {
   function drawSectionHint() {
     const row = ctx.model.sections.find((s) => s.id === draft.section_id);
     const layout = row && row.layout;
-    const show = ['apps', 'channels', 'memorials', 'trains', 'schedule', 'campaigns', 'quran', 'quranRead', 'tasks', 'matches', 'hadith', 'fixes'].includes(layout);
+    const show = ['apps', 'channels', 'memorials', 'trains', 'schedule', 'campaigns', 'quran', 'quranRead', 'tasks', 'mirath', 'matches', 'hadith', 'fixes'].includes(layout);
     sectionHint.style.display = show ? '' : 'none';
     if (!show) return;
     sectionHint.textContent = layout === 'apps'
@@ -823,6 +823,12 @@ function itemEditor(draftIn, ctx, onDone) {
             + 'وحده، يُضيفها ويؤرّخها ويعلّمها بنفسه داخل التطبيق، والتذكيرُ يعمل من جهازه هو. '
             + 'لا تضيف مهمةً هنا ولا تنسخ مهامَ أحد: فالناشر لا يقرأ عناصرَ هذا القسم (مصدرُه '
             + 'inline لا admin)، ولو فُرض يومًا إخفاؤه أو تغييرُ اسمه فمن لوحة الأقسام وحده.'
+        : layout === 'mirath'
+          ? 'قسم «حاسبة المواريث» لا عناصرَ له البتّة: الحسابُ يجري داخل التطبيق على جهاز '
+            + 'المستخدم وحده بلا إنترنت، والمذهبُ المعتمدُ هو الحنفي (المعمول به في قانون '
+            + 'المواريث المصري). مصدرُه inline ليبقى خارج مسار نشر العناصر، ولا تُضف عنصرًا '
+            + 'هنا فلن يُنشر. الترتيب المقترح 76 بعد آلة الحاسبة، وبلا معاينةٍ في الرئيسية ولا '
+            + 'إشعار، ولا إعلانَ بجوار مسألةِ وفاة.'
         : layout === 'matches'
           ? 'قسم «مباريات اليوم» لا عناصرَ له: مصدرُه كتالوجٌ مولَّد بأداة المستودع '
             + 'tools/gen-matches-catalog.mjs وملفُّه web/data/matches/catalog.json في مستودع '

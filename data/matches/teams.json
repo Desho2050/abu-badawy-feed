@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:39:28.005Z",
+  "generatedAt": "2026-12-26T04:44:41.096Z",
   "license": "CC BY-SA 4.0 — ويكيبيديا العربية",
   "source": "https://ar.wikipedia.org/",
   "teams": {
@@ -180,6 +180,9 @@
     "Angola": "أنغولا",
     "ANG": "أنغولا",
     "Egypt": "مصر",
-    "EGY": "مصر"
+    "EGY": "مصر",
+    "YASC": "يونغ أفريكانز",
+    "Raja Casablanca": "الرجاء الرياضي",
+    "RAJA": "الرجاء الرياضي"
   }
 }

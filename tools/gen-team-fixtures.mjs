@@ -39,7 +39,8 @@ export const FIXTURE_TEAM_AR = Object.freeze({
   'Zamalek': 'الزمالك', 'ZAM': 'الزمالك',
   'Angola': 'أنغولا', 'ANG': 'أنغولا',
   'CD Primeiro de Agosto': 'بريمويرو دي أغوستو', 'CPA': 'بريمويرو دي أغوستو',
-  'Club Africain': 'النادي الإفريقي', 'AFR': 'النادي الإفريقي'
+  'Club Africain': 'النادي الإفريقي', 'AFR': 'النادي الإفريقي',
+  'Raja Casablanca': 'الرجاء الرياضي', 'RAJA': 'الرجاء الرياضي'
 });
 
 const LEAGUE_AR = Object.freeze({
@@ -57,11 +58,18 @@ const VENUE_AR = Object.freeze({
   'cairo international stadium': 'استاد القاهرة الدولي',
   'borg el arab stadium': 'ستاد برج العرب',
   'al salam stadium': 'ستاد السلام',
-  'cairo military academy stadium': 'ستاد أكاديمية الشرطة بالقاهرة'
+  'cairo military academy stadium': 'ستاد أكاديمية الشرطة بالقاهرة',
+  'mohamed v stadium': 'ملعب محمد الخامس',
+  'uhuru stadium': 'ملعب أهورو'
 });
 
-const COUNTRY_AR = Object.freeze({ Egypt: 'مصر', EGY: 'مصر', Angola: 'أنغولا', ANG: 'أنغولا' });
-const CITY_AR = Object.freeze({ Cairo: 'القاهرة', Alexandria: 'الإسكندرية', Luanda: 'لواندا' });
+const COUNTRY_AR = Object.freeze({
+  Egypt: 'مصر', EGY: 'مصر', Angola: 'أنغولا', ANG: 'أنغولا',
+  Morocco: 'المغرب', Tanzania: 'تنزانيا'
+});
+const CITY_AR = Object.freeze({
+  Cairo: 'القاهرة', Alexandria: 'الإسكندرية', Luanda: 'لواندا', Casablanca: 'الدار البيضاء'
+});
 
 export const FIXTURE_COMPETITIONS = Object.freeze(FIXTURE_TEAMS.map((team) => ({
   slug: team.slug,
