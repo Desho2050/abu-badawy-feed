@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T02:33:49Z",
+  "generatedAt": "2026-12-26T04:46:25Z",
   "notice": null,
   "brand": {
     "name": "قرية أبو بدوي",
@@ -363,6 +363,23 @@
       "subtitle": "عملات وأطوال وأوزان ومساحات وحرارة وسرعات",
       "source": {
         "kind": "converter"
+      },
+      "notifications": {
+        "default": false,
+        "breaking": false
+      }
+    },
+    {
+      "id": "inheritance",
+      "title": "حاسبة المواريث",
+      "icon": "mirath",
+      "layout": "mirath",
+      "order": 76,
+      "home": false,
+      "enabled": true,
+      "subtitle": "قسمة التركة على المذهب الحنفي المعمول به في مصر، بحساب الفروض والعصبة والعول والرد والحجب، مع تنبيه أن النتيجة استرشادية وليست فتوى",
+      "source": {
+        "kind": "inline"
       },
       "notifications": {
         "default": false,
