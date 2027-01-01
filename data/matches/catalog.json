@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T11:59:17.359Z",
-  "updatedAt": "2027-01-01T11:59:17.359Z",
+  "generatedAt": "2027-01-01T19:32:35.431Z",
+  "updatedAt": "2027-01-01T19:32:35.431Z",
   "attribution": {
     "live": {
       "name": "ESPN",
@@ -15,7 +15,7 @@
     "fixtures": {
       "name": "ESPN Core",
       "url": "https://sports.core.api.espn.com/v2/sports/soccer/teams/{id}/events?limit=100",
-      "generatedAt": "2027-01-01T11:59:17.359Z"
+      "generatedAt": "2027-01-01T19:32:35.431Z"
     }
   },
   "note": "النتائجُ الحيّة من بوابة ESPN العامة؛ جدولُ الدوري المصري منقولٌ من ويكيبيديا العربية (CC BY-SA 4.0) بختم تاريخها. الأسماءُ العربية في teams.json منقولةٌ عن مقالات ويكيبيديا العربية، والنادي الذي لا مقالةً عربيةٌ ثقةً باسمه يبقى بلاتينيَّه. مواعيد منتخب مصر والأهلي والزمالك من ESPN Core؛ egy.1 يبقى اسم ملف ترتيب ويكيبيديا المنشور، لا مسار ESPN حيّ.",
