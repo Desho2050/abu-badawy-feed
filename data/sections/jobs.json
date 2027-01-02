@@ -1,162 +1,1606 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "sectionId": "jobs",
-  "updatedAt": "2026-12-07T18:38:11.553Z",
+  "updatedAt": "2027-01-02T15:39:50Z",
   "note": "كل فرصةٍ عنصرٌ هنا، والحقول كما كتبها المعلن حرفيًّا. لا تُنشر فرصةٌ قبل التحقق من صاحب العمل ورابط التقديم: التطبيق لا يضمن جهةً ولا يُقدّر راتبًا.",
   "items": [
     {
-      "id": "rss-wuf-001",
-      "title": "Front Desk Executive",
-      "date": "2026-12-07",
-      "subtitle": "Hyde Park Developments — 6th of October",
-      "image": "https://images.wuzzuf-data.net/files/company_logo/Hyde-Park-Egypt-19763-1473330352.png",
-      "imageCredit": "شعار Hyde Park",
-      "body": "<p>Hyde Park Developments / (Tawny Compound /Clubhouse - 6 of October) is currently hiring \"Front Desk\". Answer phones and operate a switchboard. Route calls to specific people. Answer inquiries about company. Greet visitors warmly and make sure they are comfortable. Call persons waiting for visitor and book them a room to meet in. Schedule meetings and conference rooms.</p>",
-      "link": "https://wuzzuf.net/jobs/p/0ad85e35-2540-4354-8e72-87fa6f868372-Front-Desk-Executive-6-October---Outsource-Hyde-Park-Giza-Egypt",
+      "id": "rss-3ea41d44f4cc",
+      "title": "Junior AI Engineer",
+      "date": "2027-01-02",
+      "subtitle": "HIC is looking for a Junior AI Engineer to join our technology team in Cairo. his is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and business tools for",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>HIC is looking for a Junior AI Engineer to join our technology team in Cairo. his is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and business tools for areas including healthcare, analytics and operations.You will use existing AI models to build features that people rely on in their daily work, and test how well they perform. Working closely with our developers and product owners, you will help take these fe</p>",
+      "tags": [
+        "IT/Software Development"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/fec44467-f1b4-4593-b6a2-e4f1ce0db583-Junior-AI-Engineer-Cairo-Egypt",
       "source": {
         "name": "WUZZUF",
-        "url": "https://wuzzuf.net/jobs/p/0ad85e35-2540-4354-8e72-87fa6f868372-Front-Desk-Executive-6-October---Outsource-Hyde-Park-Giza-Egypt"
+        "url": "https://wuzzuf.net/jobs/p/fec44467-f1b4-4593-b6a2-e4f1ce0db583-Junior-AI-Engineer-Cairo-Egypt"
       },
-      "tags": [
-        "وظائف",
-        "خدمة العملاء",
-        "10,000 - 20,000",
-        "1-3 سنوات",
-        "دائم"
-      ],
       "fields": {
-        "الجهة": "Hyde Park Developments",
-        "المجال": "خدمة العملاء",
-        "الموقع": "6th of October",
-        "النوع": "دائم",
-        "الراتب": "15000 EGP",
-        "الخبرة": "1-3 سنوات",
-        "التقديم": "قدم عبر الرابط",
-        "آخر موعد": ""
-      }
-    },
-    {
-      "id": "rss-wuf-002",
-      "title": "Production Planning Control Engineer",
-      "date": "2026-12-07",
-      "subtitle": "Zamil Steel Buildings Co — Giza",
-      "image": "https://images.wuzzuf-data.net/files/company_logo/Zamil-Steel-Buildings-Co-Egypt-12650-1510471892.jpg",
-      "imageCredit": "شعار Zamil Steel",
-      "body": "<p>Lead, develop and mentor the production team. Plan and prioritize operations to ensure maximum performance and minimum delay. Monitor the production processes and adjust schedules as needed. Prepare and submit status and performance reports.</p>",
-      "link": "https://wuzzuf.net/jobs/p/7bf5d4ce-e63a-42b4-9618-8b3ac74cf6aa-Production-Planning-Control-Engineer-Zamil-Steel-Buildings-Co-Giza-Egypt",
-      "source": {
-        "name": "WUZZUF",
-        "url": "https://wuzzuf.net/jobs/p/7bf5d4ce-e63a-42b4-9618-8b3ac74cf6aa-Production-Planning-Control-Engineer-Zamil-Steel-Buildings-Co-Giza-Egypt"
-      },
-      "tags": [
-        "مهندس",
-        "إنتاج",
-        "1-3 سنوات",
-        "دائم",
-        "هندسة الإنتاج",
-        "هندسة"
-      ],
-      "fields": {
-        "الجهة": "Zamil Steel Buildings Co",
-        "المجال": "هندسة الإنتاج",
-        "الموقع": "Giza",
-        "النوع": "دائم",
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
         "الراتب": "Negotiable",
-        "الخبرة": "1-3 سنوات",
-        "التقديم": "قدم عبر الرابط",
-        "آخر موعد": ""
-      }
-    },
-    {
-      "id": "rss-wuf-003",
-      "title": "Service Center Receptionist / Data Entry Operator",
-      "date": "2026-12-07",
-      "subtitle": "Bouri Group — Cairo",
-      "image": "https://images.wuzzuf-data.net/files/company_logo/Bouri-Group-Egypt-56717-1602516656.jpg",
-      "imageCredit": "شعار Bouri Group",
-      "body": "<p>Receive and assist customers at the service center, ensuring a professional and positive customer experience. Act as the first point of contact for customers, handling inquiries and coordinating with the relevant workshop team. Accurately enter, update, and maintain financial and service-related information.</p>",
-      "link": "https://wuzzuf.net/jobs/p/46d42100-4d88-4138-8758-38d70ffe0639-Service-Center-Receptionist---Data-Entry-Operator-Bouri-Group-Cairo-Egypt",
-      "source": {
-        "name": "WUZZUF",
-        "url": "https://wuzzuf.net/jobs/p/46d42100-4d88-4138-8758-38d70ffe0639-Service-Center-Receptionist---Data-Entry-Operator-Bouri-Group-Cairo-Egypt"
-      },
-      "tags": [
-        "استقبال",
-        "Data Entry",
-        "1-2 سنوات",
-        "دائم",
-        "خدمة العملاء"
-      ],
-      "fields": {
-        "الجهة": "Bouri Group",
-        "المجال": "خدمة العملاء",
-        "الموقع": "New Cairo",
-        "النوع": "دائم",
-        "الراتب": "Negotiable",
-        "الخبرة": "1-2 سنوات",
-        "التقديم": "قدم عبر الرابط",
-        "آخر موعد": ""
-      }
-    },
-    {
-      "id": "rss-wuf-004",
-      "title": "Italian Back Office Agent",
-      "date": "2026-12-07",
-      "subtitle": "OWORKERS — Cairo",
-      "image": "https://images.wuzzuf-data.net/files/company_logo/oworkers-United-Kingdom-26841-1614092710.jpeg",
-      "imageCredit": "شعار OWORKERS",
-      "body": "<p>OWORKERS is a global multilingual outsourcing company hiring Italian-speaking Back Office Agent. Work location: On-Site in Maadi. Responsibilities include handling customer inquiries through designated communication channels (90% tickets + 10% calls), communicating effectively with Italian-speaking customers, and investigating customer concerns.</p>",
-      "link": "https://wuzzuf.net/jobs/p/9561a7f4-5ae2-4e3f-a076-288ad44c1d05-Italian-Back-Office-Agent-oworkers-Cairo-Egypt",
-      "source": {
-        "name": "WUZZUF",
-        "url": "https://wuzzuf.net/jobs/p/9561a7f4-5ae2-4e3f-a076-288ad44c1d05-Italian-Back-Office-Agent-oworkers-Cairo-Egypt"
-      },
-      "tags": [
-        "Office",
-        "إيطالية",
-        "3-7 سنوات",
-        "دائم"
-      ],
-      "fields": {
-        "الجهة": "OWORKERS",
-        "المجال": "Office",
+        "المجال": "IT/Software Development",
         "الموقع": "Maadi",
-        "النوع": "دائم",
-        "الراتب": "Negotiable",
-        "الخبرة": "3-7 سنوات",
-        "التقديم": "قدم عبر الرابط",
-        "آخر موعد": ""
+        "التقديم": "Bachelor's degree in a related field, or equivalent practical experienceProficient in Python, especially with libraries such as Tensor flow, or Pytorch.At least one AI project you built yourself and can explain. University and personal projects countBasic understanding of how language models work an",
+        "عدد المطلوب": "1 open vacancies"
       }
     },
     {
-      "id": "rss-wuf-005",
-      "title": "Sales Manager (kitchens & dressing)",
-      "date": "2026-12-07",
-      "subtitle": "Abdelaziz elsallab — Cairo",
-      "image": "https://images.wuzzuf-data.net/files/company_logo/Abdelaziz-elsallab-Egypt-115575-1731412908.jpeg",
-      "imageCredit": "شعار Abdelaziz elsallab",
-      "body": "<p>Collaborate with clients to understand their kitchen needs and preferences, delivering tailored design solutions. Develop detailed kitchen layouts and technical drawings using CAD software. Present design concepts and proposals to clients, and coordinate with production and installation teams to ensure seamless execution of kitchen projects.</p>",
-      "link": "https://wuzzuf.net/jobs/p/717c35fe-f401-4ab2-8232-363b7f201b5c-Sales-Managerkitchens-dressing-Abdelaziz-elsallab-Cairo-Egypt",
+      "id": "rss-8fa51746d4b0",
+      "title": "Interior Architect",
+      "date": "2027-01-02",
+      "subtitle": "* Prepare and review architectural shop drawings and as-built drawings.* Review and coordinate architectural drawings with other disciplines.* Prepare material submittals and technical documentation * Coordinate with site team to ensure smo",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/121613257676e9299abb36.jpeg",
+      "imageCredit": "شعار MOMENTUM",
+      "body": "<p>* Prepare and review architectural shop drawings and as-built drawings.* Review and coordinate architectural drawings with other disciplines.* Prepare material submittals and technical documentation * Coordinate with site team to ensure smooth project execution.*Join site walks and coordination meetings to resolve technical clashes, support NCR closures, and keep audit-ready logs.*Draft RFIs, Material Approval Requests (MARs), method statements, and inspection/test plans; track consultant and c</p>",
+      "tags": [
+        "Engineering - Construction/Civil/Archite"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/17080696-69be-42a6-9fdc-f5d3acf12e8c-Interior-Architect-MOMENTUM-Giza-Egypt",
       "source": {
         "name": "WUZZUF",
-        "url": "https://wuzzuf.net/jobs/p/717c35fe-f401-4ab2-8232-363b7f201b5c-Sales-Managerkitchens-dressing-Abdelaziz-elsallab-Cairo-Egypt"
+        "url": "https://wuzzuf.net/jobs/p/17080696-69be-42a6-9fdc-f5d3acf12e8c-Interior-Architect-MOMENTUM-Giza-Egypt"
       },
-      "tags": [
-        "مبيعات",
-        "ديكور",
-        "دائم",
-        "إدارة",
-        "3-6 سنوات"
-      ],
       "fields": {
-        "الجهة": "Abdelaziz elsallab",
-        "المجال": "مبيعات",
-        "الموقع": "Cairo",
-        "النوع": "دائم",
+        "الجهة": "MOMENTUM",
+        "النوع": "Full Time",
+        "الخبرة": "2-3 years",
         "الراتب": "Negotiable",
-        "الخبرة": "3-6 سنوات",
-        "التقديم": "قدم عبر الرابط",
-        "آخر موعد": ""
+        "المجال": "Engineering - Construction/Civil/Architecture",
+        "التقديم": "Job Requirements- Bachelor's degree in Architectural Engineering.- 1-3 years of experience as a Technical Office Engineer.- Hands-on experience in preparing shop drawings and technical coordination.- Good knowledge of finishing works and material specifications.- Good communication and problem solvi",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-ef634897b4b0",
+      "title": "Junior DevOps Engineer (Cloud)",
+      "date": "2027-01-02",
+      "subtitle": "HIC is looking for a Junior DevOps Engineer (Cloud) to join our technology team in Cairo. This is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and busine",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>HIC is looking for a Junior DevOps Engineer (Cloud) to join our technology team in Cairo. This is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and business tools for areas including healthcare, analytics and operations.You will help keep our cloud services running and make it easier for developers to release their work safely. You will learn from the engineers who run these systems today.What you will doHelp</p>",
+      "tags": [
+        "IT/Software Development"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/d4ac67fd-054c-425c-82e3-027d36761ab1-Junior-DevOps-Engineer-Cloud-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/d4ac67fd-054c-425c-82e3-027d36761ab1-Junior-DevOps-Engineer-Cloud-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "IT/Software Development",
+        "الموقع": "Maadi",
+        "التقديم": "Bachelor's degree in a related field, or equivalent practical experienceHands-on experience with a cloud platform such as AWS, Google Cloud or Azure. Internships and personal projects countComfortable using the Linux command lineBasic knowledge of Kubernetes, Docker, Digital Ocean and GitBasic under",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-7562e48b7b32",
+      "title": "Sales and Marketing Team Leader",
+      "date": "2027-01-02",
+      "subtitle": "Clinic & Provider Acquisition: Lead field and outbound sales efforts across Greater Cairo (Maadi, Nasr City, Heliopolis, New Cairo, 6th of October, Sheikh Zayed) to sign and activate clinics, doctors, labs, and diagnostic centers.Commercial",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/8446509766b02b05c9fc3d.jpeg",
+      "imageCredit": "شعار KEB International Group",
+      "body": "<p>Clinic &amp; Provider Acquisition: Lead field and outbound sales efforts across Greater Cairo (Maadi, Nasr City, Heliopolis, New Cairo, 6th of October, Sheikh Zayed) to sign and activate clinics, doctors, labs, and diagnostic centers.Commercial Deal-Shaping: Pitch and close partnerships under MediLink360’s commission-based model (completed bookings, voucher promotions, and paid marketing campaigns), clearly explaining payout mechanics and free trial terms to clinic owners.Team Leadership &amp; Coaching</p>",
+      "tags": [
+        "Business Development"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/f4ab8912-76f3-4105-b358-6ad0ee989324-Sales-and-Marketing-Team-Leader-KEB-International-Group-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/f4ab8912-76f3-4105-b358-6ad0ee989324-Sales-and-Marketing-Team-Leader-KEB-International-Group-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "KEB International Group",
+        "النوع": "Full Time",
+        "الخبرة": "5-10 years",
+        "الراتب": "25000 to 27000 EGP Per Month",
+        "المجال": "Business Development",
+        "الموقع": "Maadi",
+        "التقديم": "3–5+ years of B2B2C field sales or business development experience in Egypt, with at least 1–2 years leading or mentoring a sales team.Healthcare / Network Background: Proven track record selling to clinics, hospitals, doctors, labs, pharmacies, TPAs, or medical insurance/discount networks in Greate",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-a698fba661e4",
+      "title": "Automated Testing Specialist",
+      "date": "2027-01-02",
+      "subtitle": "HIC is looking for an Automated Testing Specialist to join our technology team in Cairo. This is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and busines",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>HIC is looking for an Automated Testing Specialist to join our technology team in Cairo. This is a hybrid role: you will work from our Cairo office and also from home when required. We build digital platforms, AI-powered systems and business tools for areas including healthcare, analytics and operations.You will write the automated tests that catch problems before our users do, and help the team release with confidence. You will also check that our AI features give correct and safe answers.What</p>",
+      "tags": [
+        "Quality"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/5393fbb5-e55f-4995-90f0-dafa83e371ae-Automated-Testing-Specialist-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/5393fbb5-e55f-4995-90f0-dafa83e371ae-Automated-Testing-Specialist-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "1-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Quality",
+        "الموقع": "Maadi",
+        "التقديم": "Bachelor's degree in a related field, or equivalent practical experienceHands-on experience automating tests with a tool such as Playwright, Selenium or Cypress, including tests you wrote in code yourselfWorking knowledge of at least one language, such as JavaScript, TypeScript, Python or JavaExperi",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-b0ed29a6d9bb",
+      "title": "Customer Service Specialist– Vodafone UK (VOIS)",
+      "date": "2027-01-02",
+      "subtitle": "About VOISVOIS provide innovative solutions and services in the telecommunications industry. Our focus is on delivering seamless connectivity, exceptional customer service, and cutting-edge technology to our clients.Job DescriptionAct as a",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6569795536739e9cce8d29.png",
+      "imageCredit": "شعار VOIS Egypt",
+      "body": "<p>About VOISVOIS provide innovative solutions and services in the telecommunications industry. Our focus is on delivering seamless connectivity, exceptional customer service, and cutting-edge technology to our clients.Job DescriptionAct as a front-line interface with customers of Vodafone Ireland Customers.Role involves responding to customers over the phone and resolving their inquiries.Maintaining the customer experience and providing the best image to the company.BenefitsVery Attractive Packag</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/94f2268a-164c-4d49-94a7-cdb452ad1fc8-Customer-Service-Specialist%E2%80%93-Vodafone-UK-VOIS-VOIS-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/94f2268a-164c-4d49-94a7-cdb452ad1fc8-Customer-Service-Specialist%E2%80%93-Vodafone-UK-VOIS-VOIS-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "VOIS Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "0-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Customer Service/Support",
+        "التقديم": "Fluent in English C1 is a MustGraduates onlyEgyptian Nationality is a must.Having experience in Call Centre (English Account) is a plus.Soft and communication skills.Males & Females are welcome to apply",
+        "عدد المطلوب": "50 open vacancies"
+      }
+    },
+    {
+      "id": "rss-de753a803376",
+      "title": "Customer Service Specialist– Vodafone UK & Ireland (VOIS))",
+      "date": "2027-01-02",
+      "subtitle": "About VOISVOIS provide innovative solutions and services in the telecommunications industry. Our focus is on delivering seamless connectivity, exceptional customer service, and cutting-edge technology to our clients.Job DescriptionAct as a",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6569795536739e9cce8d29.png",
+      "imageCredit": "شعار VOIS Egypt",
+      "body": "<p>About VOISVOIS provide innovative solutions and services in the telecommunications industry. Our focus is on delivering seamless connectivity, exceptional customer service, and cutting-edge technology to our clients.Job DescriptionAct as a front-line interface with customers of Vodafone Ireland Customers.Role involves responding to customers over the phone and resolving their inquiries.Maintaining the customer experience and providing the best image to the company.BenefitsVery Attractive Packag</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/3bb1dc6b-1e18-4232-908e-78ecbdd13324-Customer-Service-Specialist%E2%80%93-Vodafone-UK---Ireland-VOIS-VOIS-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/3bb1dc6b-1e18-4232-908e-78ecbdd13324-Customer-Service-Specialist%E2%80%93-Vodafone-UK---Ireland-VOIS-VOIS-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "VOIS Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "0-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Customer Service/Support",
+        "التقديم": "Fluent in English C1 is a MustGraduates onlyEgyptian Nationality is a must.Having experience in Call Centre (English Account) is a plus.Soft and communication skills.Males & Females are welcome to apply",
+        "عدد المطلوب": "50 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e7b568ae5873",
+      "title": "Operations Manager",
+      "date": "2027-01-01",
+      "subtitle": "BLINK is looking for a proactive and organized Operations Specialist to manage and coordinate daily marketplace operations, ensuring a smooth experience for customers, vendors, and contractors.Key Responsibilities:* Manage and follow up on",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/8813743876b380efc8ff43.png",
+      "imageCredit": "شعار Blink",
+      "body": "<p>BLINK is looking for a proactive and organized Operations Specialist to manage and coordinate daily marketplace operations, ensuring a smooth experience for customers, vendors, and contractors.Key Responsibilities:* Manage and follow up on daily customer orders.* Coordinate with vendors regarding product availability, pricing, and delivery.* Manage finishing service requests and coordinate with contractors.* Follow up on deliveries, installations, and project completion.* Handle customer inquir</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/0739bdb4-3b9b-4365-9f81-de6d5d20252e-Operations-Manager-Blink-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/0739bdb4-3b9b-4365-9f81-de6d5d20252e-Operations-Manager-Blink-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Blink",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "الموقع": "New Cairo",
+        "التقديم": "Requirements:* 3-5 years of experience in operations, e-commerce, or customer service.* Excellent communication and organizational skills.* Strong problem-solving and multitasking abilities.* Good command of Arabic and English.* Proficiency in Excel and Google Sheets.* Ability to work independently",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-08b75ecf10c5",
+      "title": "Senior HR Specialist",
+      "date": "2027-01-01",
+      "subtitle": "- Manage the full recruitment cycle, from job posting and candidate screening to interviews, job offers, and onboarding.Prepare monthly payroll inputs, including attendance, overtime, leave and deductions.- Handle all Personnel Affairs acti",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>- Manage the full recruitment cycle, from job posting and candidate screening to interviews, job offers, and onboarding.Prepare monthly payroll inputs, including attendance, overtime, leave and deductions.- Handle all Personnel Affairs activities, including hiring, resignations, terminations, contracts, employee files, and clearances.- Manage daily attendance and departure records through fingerprint systems.- Monitor employee absences, late arrivals, early departures, overtime, and leave balan</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/aded6dcd-d7eb-4865-8d34-108741db7865-Senior-HR-Specialist-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/aded6dcd-d7eb-4865-8d34-108741db7865-Senior-HR-Specialist-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "الموقع": "10th of Ramadan City",
+        "التقديم": "Bachelor's degree in Business Administration, Human Resources, Law, or a related field.- 3 –7 years of relevant experience in Human Resources, covering Personnel Affairs, Recruitment, and Payroll.- Proven experience in recruiting both White-Collar and Blue-Collar employees.- Strong knowledge of Egyp",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-53b185833598",
+      "title": "Personnel Specialist",
+      "date": "2027-01-01",
+      "subtitle": "We are looking for a Personnel Specialist to join Hudl’s People Operations team in Egypt. The role will support personnel operations for 1,400+ employees and will report directly to the People Operations & Total Rewards Supervisor. The idea",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/17747947786aafa0adf317e.png",
+      "imageCredit": "شعار Hudlstatsbomb",
+      "body": "<p>We are looking for a Personnel Specialist to join Hudl’s People Operations team in Egypt. The role will support personnel operations for 1,400+ employees and will report directly to the People Operations &amp; Total Rewards Supervisor. The ideal candidate will have solid hands-on personnel experience, strong knowledge of Egyptian Labor Law, Social Insurance, and Labor Office procedures, and excellent attention to documentation accuracy and compliance.</p>",
+      "tags": [
+        "Human Resources"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4b40bdd8-7096-4e6c-b92f-7bb865b52dee-Personnel-Specialist-Hudlstatsbomb-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4b40bdd8-7096-4e6c-b92f-7bb865b52dee-Personnel-Specialist-Hudlstatsbomb-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Hudlstatsbomb",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Human Resources",
+        "التقديم": "2–5 years of relevant experience, including at least 2 years of direct personnel experience.Strong knowledge of Egyptian Labor Law. Strong knowledge of Egyptian Social Insurance and Labor Office procedures. Advanced Microsoft Excel skills and basic reporting/data analysis capability. Experience with",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-be636de661a1",
+      "title": "Recruitment Specialist",
+      "date": "2027-01-01",
+      "subtitle": "· Manage the full recruitment lifecycle, including job requisition, sourcing, screening, interviewing, and onboarding of candidates.· Partner with hiring managers to understand role requirements and define recruitment strategies.· Source ca",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/629008628642aca54165e0.png",
+      "imageCredit": "شعار ENOVA Facilities Management",
+      "body": "<p>· Manage the full recruitment lifecycle, including job requisition, sourcing, screening, interviewing, and onboarding of candidates.· Partner with hiring managers to understand role requirements and define recruitment strategies.· Source candidates through multiple channels, including job portals, social media, referrals, and professional networks.· Conduct candidate assessments, interviews, and reference checks to ensure quality hiring decisions.· Maintain accurate recruitment records and repo</p>",
+      "tags": [
+        "Human Resources"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/89d1d5f3-d5f2-4b5f-8d78-accfefbec34c-Recruitment-Specialist-ENOVA-Facilities-Management-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/89d1d5f3-d5f2-4b5f-8d78-accfefbec34c-Recruitment-Specialist-ENOVA-Facilities-Management-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "ENOVA Facilities Management",
+        "النوع": "Full Time",
+        "الخبرة": "5-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Human Resources",
+        "الموقع": "New Cairo",
+        "التقديم": "Bachelor’s degree in Human Resources, Business Administration, Psychology, or a related field· Minimum 5-7 years of experience in recruitment, talent acquisition, or HR business partnering.Facility Management / Engineering Industry background or any related field is preferableStrong knowledge of rec",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-941d0ad17890",
+      "title": "Accountant",
+      "date": "2027-01-01",
+      "subtitle": "English language proficiency, along with computer skills and experience using artificial intelligence software.",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>English language proficiency, along with computer skills and experience using artificial intelligence software.</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4407b109-021b-407c-be19-a41d3eb7013f-Accountant-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4407b109-021b-407c-be19-a41d3eb7013f-Accountant-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "7000 to 10000 EGP Per Month",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Heliopolis",
+        "التقديم": "- Bachelor's degree in Commerce, Accounting or a related field- 3 to 5 years of accounting experience- Very good knowledge of Excel and accounting software- English language proficiency, along with computer skills- Experience using artificial intelligence (AI) tools- Accuracy and good organization",
+        "عدد المطلوب": "6 open vacancies"
+      }
+    },
+    {
+      "id": "rss-c8a0b60d3d02",
+      "title": "Business Developer",
+      "date": "2026-12-31",
+      "subtitle": "About the RoleAre you a strategic hunter with a passion for technology and security? We are looking for a proactive, self-driven Business Development Manager to spearhead our growth in the IT and Physical Security systems sector. This is no",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>About the RoleAre you a strategic hunter with a passion for technology and security? We are looking for a proactive, self-driven Business Development Manager to spearhead our growth in the IT and Physical Security systems sector. This is not just a sales role; it is an opportunity to build a territory from the ground up from the comfort of your home office.You will be the architect of our revenue stream, operating with high autonomy to identify lucrative tender opportunities and establish our b</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/2e8c7e5d-cc36-49c1-bef7-2cada4b05b40-Business-Developer-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/2e8c7e5d-cc36-49c1-bef7-2cada4b05b40-Business-Developer-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "التقديم": "Job RequirementsExperience & Track Record3–7 years of proven experience as a Business Development Manager or in a similar sales role within the IT and/or Physical Security industry.Demonstrated Track Record: A verifiable history of winning tenders, acquiring new accounts, or exceeding sales quotas.",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-9f33a7aa5b09",
+      "title": "Site Engineer (Wood, Aluminum, Steel, and Marble)",
+      "date": "2026-12-31",
+      "subtitle": "El Alfy Saraya Group is hiring Site / Execution Engineers to join our manufacturing and project sectors (Wood, Aluminum, Steel, and Marble). Reporting to the Project / Production Manager, you will be responsible for supervising on-site inst",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/13229078866a0f5d156c1b.png",
+      "imageCredit": "شعار El Alfy Group",
+      "body": "<p>El Alfy Saraya Group is hiring Site / Execution Engineers to join our manufacturing and project sectors (Wood, Aluminum, Steel, and Marble). Reporting to the Project / Production Manager, you will be responsible for supervising on-site installation and fabrication activities, ensuring work is executed accurately according to shop drawings, timelines, and quality standards.Key Responsibilities:Supervise and manage daily site installation and/or fabrication operations for your respective sector:W</p>",
+      "tags": [
+        "Project/Program Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/81ec6957-c7b3-4f81-94d0-0a74040301f2-Site-Engineer-Wood-Aluminum-Steel-and-Marble-El-Alfy-Group-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/81ec6957-c7b3-4f81-94d0-0a74040301f2-Site-Engineer-Wood-Aluminum-Steel-and-Marble-El-Alfy-Group-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "El Alfy Group",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Project/Program Management",
+        "التقديم": "3–6 years of experience as a Site/Execution Engineer within Wood, Aluminum, Steel, or Marble projects.Bachelor’s degree in Engineering (Civil, Mechanical, Architecture, or equivalent).Strong knowledge of site execution, installation methods, shop drawing interpretation, and quality control.Solid sup",
+        "عدد المطلوب": "5 open vacancies"
+      }
+    },
+    {
+      "id": "rss-92cc6dfea363",
+      "title": "Utilities Section Head",
+      "date": "2026-12-31",
+      "subtitle": "Holw ElSham Gardens We are looking for an experienced Utilities Section Head to lead and manage the utilities department, ensuring the efficient operation, maintenance, and reliability of all utility systems supporting our food manufacturin",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Holw-El-Sham-Egypt-14366-1555583131.png",
+      "imageCredit": "شعار Holw El Sham",
+      "body": "<p>Holw ElSham Gardens We are looking for an experienced Utilities Section Head to lead and manage the utilities department, ensuring the efficient operation, maintenance, and reliability of all utility systems supporting our food manufacturing facilities. Key Responsibilities - Lead and supervise the utilities team and daily operations.- Ensure the efficient operation of all utilities systems supporting production lines.- Manage preventive and corrective maintenance activities.- Monitor the perfo</p>",
+      "tags": [
+        "Engineering - Other"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/7188874c-2d3a-437d-aaf4-3f504483367c-Utilities-Section-Head-Holw-El-Sham-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/7188874c-2d3a-437d-aaf4-3f504483367c-Utilities-Section-Head-Holw-El-Sham-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Holw El Sham",
+        "النوع": "Full Time",
+        "الخبرة": "5-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Engineering - Other",
+        "الموقع": "6th of October",
+        "التقديم": "- Bachelor's degree in Mechanical Engineering or Electrical Engineering.- Minimum 10 years of relevant experience in utilities engineering.- Previous experience in food manufacturing or FMCG companies is highly preferred.- Strong experience in industrial utilities systems and equipment.- Proven lead",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-22eb7ada6965",
+      "title": "Senior Project Follow-up Officer",
+      "date": "2026-12-31",
+      "subtitle": "Holw ElSham Gardens. Job Summary: We are looking for a highly organized and detail-oriented female Senior Project Follow-up Officer to join our team. The ideal candidate should have strong administrative and coordination skills, preferably",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Holw-El-Sham-Egypt-14366-1555583131.png",
+      "imageCredit": "شعار Holw El Sham",
+      "body": "<p>Holw ElSham Gardens. Job Summary: We are looking for a highly organized and detail-oriented female Senior Project Follow-up Officer to join our team. The ideal candidate should have strong administrative and coordination skills, preferably with experience in the industrial or manufacturing sector. Key Responsibilities: - Follow up on ongoing projects and ensure timely execution.- Prepare project progress reports and follow-up schedules.- Coordinate with different departments to ensure smooth wo</p>",
+      "tags": [
+        "Project/Program Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/86528bf6-0dc9-4187-9ef2-eee75705f4d4-Senior-Project-Follow-up-Officer-Holw-El-Sham-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/86528bf6-0dc9-4187-9ef2-eee75705f4d4-Senior-Project-Follow-up-Officer-Holw-El-Sham-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Holw El Sham",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Project/Program Management",
+        "الموقع": "6th of October",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-c8a7dc404450",
+      "title": "Collection Advisor (Solid B1)",
+      "date": "2026-12-31",
+      "subtitle": "We are hiring Very good English speakers to be Collection Advisor responsible for handling customers through Outbound calls to convince them pay their bills.Job Benefits:Salary NET 9,750 (8,350 + 1,400 KPIs)Commissions up to 4,500 grossPaid",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>We are hiring Very good English speakers to be Collection Advisor responsible for handling customers through Outbound calls to convince them pay their bills.Job Benefits:Salary NET 9,750 (8,350 + 1,400 KPIs)Commissions up to 4,500 grossPaid trainingAnnual salary increaseSocial and medical insurance (from day 1)Chance for promoted after 6 monthsLocation: Mohandsien- Imbaba (no transportation provided)</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4cd37b81-ce15-46b1-ab67-56379a6eac3a-Collection-Advisor-Solid-B1-Etisalat-CX-Solutions-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4cd37b81-ce15-46b1-ab67-56379a6eac3a-Collection-Advisor-Solid-B1-Etisalat-CX-Solutions-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "years",
+        "الراتب": "8350 to 9750 EGP Per Month",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Mohandessin",
+        "التقديم": "Job Requirements:Very good in English (Solid B1)University GradesExperience in Customer-Facing roles is a PlusAbility to commit to our morning shift 7,8,9 AM",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-2b8a109c0212",
+      "title": "Internal Auditor",
+      "date": "2026-12-31",
+      "subtitle": "Responsibilities:* Review and verify the accuracy of financial transactions, supporting documentation, and records related to revenues and expenses. Ensure the proper accounting treatment of journal entries, including accurate recording, po",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>Responsibilities:* Review and verify the accuracy of financial transactions, supporting documentation, and records related to revenues and expenses. Ensure the proper accounting treatment of journal entries, including accurate recording, posting, balancing, and classification in accordance with applicable accounting standards.* Review financial statements to ensure the accuracy of reported data and proper presentation and classification in compliance with applicable accounting standards.* Execu</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/f16ca873-2fb5-4385-94eb-69687cf144cd-Internal-Auditor-Qalubia-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/f16ca873-2fb5-4385-94eb-69687cf144cd-Internal-Auditor-Qalubia-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Qalyub",
+        "التقديم": "Ability to work under pressure and meet deadlines.Analytical thinker with strong conceptual and problem-solving skills.Excellent computer skills (Excel, Microsoft Word ).Proven knowledge of auditing standards and procedures, laws, rules and regulationsBS degree in Accounting or FinanceOracle user is",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-4b8a1d050827",
+      "title": "Front Desk Coordinator",
+      "date": "2026-12-31",
+      "subtitle": "We are seeking a dynamic, detail-oriented, and highly organized Front Desk Coordinator to serve as the company's first point of contact while contributing to HR and administrative functions.The ideal candidate is a proactive individual who",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>We are seeking a dynamic, detail-oriented, and highly organized Front Desk Coordinator to serve as the company's first point of contact while contributing to HR and administrative functions.The ideal candidate is a proactive individual who combines interpersonal skills with a solid understanding of recruitment practices, professional communication, and operational coordinationKey Responsibilities:Manage front desk operations and welcome visitors professionally.Handle incoming calls, corresponde</p>",
+      "tags": [
+        "Human Resources"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4b55af8d-c1b6-4d30-8a84-34ac7dfebe4e-Front-Desk-Coordinator-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4b55af8d-c1b6-4d30-8a84-34ac7dfebe4e-Front-Desk-Coordinator-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Human Resources",
+        "التقديم": "Bachelor's degree in a relevant field.2–4 years of relevant experience as Front DeskGood knowledge of recruitment processes and candidate sourcing techniques.Very good command of English.Proficiency in Microsoft Office.Excellent communication and interpersonal skills (Must)Presentable, organized, an",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e7d2334f6616",
+      "title": "Dispatcher",
+      "date": "2026-12-31",
+      "subtitle": "We are looking for an Experienced Dispatcher to join our team on-site in Cairo, Egypt for a towing company based in the United States.The Impact You Will Make:Mastering the Map: You will utilize advanced Route planning and Gps tracking to n",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار Yaffo Towing",
+      "body": "<p>We are looking for an Experienced Dispatcher to join our team on-site in Cairo, Egypt for a towing company based in the United States.The Impact You Will Make:Mastering the Map: You will utilize advanced Route planning and Gps tracking to navigate the map, ensuring maximum efficiency.Command Center Operations: Take charge of Inbound and outbound call handling, acting as the primary link between customers in distress and our fleet.Specialized Dispatching: You will lead Towing dispatching and Roa</p>",
+      "tags": [
+        "Logistics/Supply Chain"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/5823ae69-39ce-49cd-b347-d8867077afc4-Dispatcher-Yaffo-Towing-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/5823ae69-39ce-49cd-b347-d8867077afc4-Dispatcher-Yaffo-Towing-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Yaffo Towing",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "40000 to 55000 EGP Per Month",
+        "المجال": "Logistics/Supply Chain",
+        "التقديم": "Proven Expertise: You bring 1-3 years of experience in a dispatching or logistics environment, specifically within the Experienced career level.Technical Mastery: Hands-on proficiency with Gps tracking systems and Route planning software is essential. Experience with Towbook is a big plus.Communicat",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-af5edb330a21",
+      "title": "Senior Business Development Engineer",
+      "date": "2026-12-31",
+      "subtitle": "Job Purpose: Drive business growth by achieving sales targets, expanding the customer base, and strengthening strategic relationships within the assigned territory and product portfolio. The role focuses on delivering integrated technical a",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/National-Electricity-Technology-Co--Egypt-10451-1592920410.jpg",
+      "imageCredit": "شعار National Electricity Technology Co.",
+      "body": "<p>Job Purpose: Drive business growth by achieving sales targets, expanding the customer base, and strengthening strategic relationships within the assigned territory and product portfolio. The role focuses on delivering integrated technical and commercial solutions that meet client needs, while ensuring operational excellence, customer satisfaction, and alignment with the company’s strategic objectives.Key Responsibilities:Achieve assigned sales targets and contribute to overall revenue growth in</p>",
+      "tags": [
+        "Engineering - Mechanical/Electrical"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/a9054ac7-27ee-4d5a-8508-b9ad44322a47-Senior-Business-Development-Engineer-National-Electricity-Technology-Co-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/a9054ac7-27ee-4d5a-8508-b9ad44322a47-Senior-Business-Development-Engineer-National-Electricity-Technology-Co-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "National Electricity Technology Co.",
+        "النوع": "Full Time",
+        "الخبرة": "6-10 years",
+        "الراتب": "Negotiable",
+        "المجال": "Engineering - Mechanical/Electrical",
+        "التقديم": "Qualifications & Experience:Bachelor’s degree in Electrical or Mechanical Engineering.MBA is a plus.6–10 years of experience in business development or sales within electrical services, industrial solutions, or manufacturing sectors.Proven track record of achieving and exceeding sales targets.Strong",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-5f38e100f669",
+      "title": "Sales Manager",
+      "date": "2026-12-31",
+      "subtitle": "We are looking for a motivated and results-driven Sales Manager to drive business growth, develop new market opportunities, and build strong customer relationships within our industrial and agricultural machinery sectors.Why Join Acto Trade",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/17118148716b365ba4c5257.jpeg",
+      "imageCredit": "شعار ACTO TRADE",
+      "body": "<p>We are looking for a motivated and results-driven Sales Manager to drive business growth, develop new market opportunities, and build strong customer relationships within our industrial and agricultural machinery sectors.Why Join Acto Trade?Join a company with over 30 years of industry experience, work with diverse industrial and agricultural solutions, be part of a growing business serving the MENA regionGrow Your Career with Acto Trade!</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/7751e442-10dc-4ed2-a958-0d2f46ad3ebf-Sales-Manager-ACTO-TRADE-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/7751e442-10dc-4ed2-a958-0d2f46ad3ebf-Sales-Manager-ACTO-TRADE-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "ACTO TRADE",
+        "النوع": "Full Time",
+        "الخبرة": "5-10 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "الموقع": "Haram",
+        "التقديم": "Develop and implement sales strategies to achieve business targets.Identify new business opportunities and expand the customer base.Build and maintain strong relationships with clients and key accounts.Manage sales activities, monitor performance, and follow up on business opportunities.Promote the",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e2b2079505df",
+      "title": "Accountant",
+      "date": "2026-12-31",
+      "subtitle": "Key ResponsibilitiesMaintain accurate financial records, including general ledger and accounts payablePrepare invoices, reconcile bank and supplier accounts.Manage submissions and follow-ups with government entities such as the Egyptian Tax",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Premium-Information-Technology-Egypt-150958-1797169850.jpeg",
+      "imageCredit": "شعار Premium Information Technology",
+      "body": "<p>Key ResponsibilitiesMaintain accurate financial records, including general ledger and accounts payablePrepare invoices, reconcile bank and supplier accounts.Manage submissions and follow-ups with government entities such as the Egyptian Tax Authority, Social Insurance Authority, and Commercial Registry</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/3a77595e-bf8f-4f77-a974-c0fe545d50e0-Accountant-Premium-Information-Technology-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/3a77595e-bf8f-4f77-a974-c0fe545d50e0-Accountant-Premium-Information-Technology-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Premium Information Technology",
+        "النوع": "Full Time",
+        "الخبرة": "0-1 years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "التقديم": "RequirementsBachelor's Degree in Accounting, Commerce, or Business Administration.0-1 years of relevant accounting experience in EgyptProven experience dealing with government authorities, especially tax and social insuranceGood knowledge of Egyptian tax regulations and accounting standardsProficien",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-91e5dc714e4d",
+      "title": "Operations Manager",
+      "date": "2026-12-31",
+      "subtitle": "We are seeking an experienced Operations Manager to oversee all non-production operations across the farm. The role is responsible for managing vehicle and driver activities, supervising maintenance and operational workers, and ensuring the",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/535191517639704a6ca1a5.jpeg",
+      "imageCredit": "شعار Floramix Egypt",
+      "body": "<p>We are seeking an experienced Operations Manager to oversee all non-production operations across the farm. The role is responsible for managing vehicle and driver activities, supervising maintenance and operational workers, and ensuring the proper operation and maintenance of the farm's facilities and utilities.Job Details:Location: Kafr Hakim – Mansoureya, GizaWorking Days: 6 days per weekWorking Hours: 8:00 AM – 4:00 PMAge Range: 36–42 yearsKey Responsibilities1. Fleet and Drivers ManagementM</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/6b02ed52-20b3-4ada-b114-e59d6f81c173-Operations-Manager-Floramix-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/6b02ed52-20b3-4ada-b114-e59d6f81c173-Operations-Manager-Floramix-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Floramix Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "15-20 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "التقديم": "Bachelor's degree in a relevant discipline.Previous experience in operations management, preferably in agricultural or farm operations.Experience managing and coordinating blue-collar workers and technical maintenance teams.General awareness of digital transformation and its applications in operatio",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-bb25e3ce4a8f",
+      "title": "Investor Relations Manager",
+      "date": "2026-12-31",
+      "subtitle": "Managing relationships and communications with investors and shareholders.Handling legal matters related to investors and shareholders.Reviewing and drafting contracts, agreements, and legal documents.Following up on General Assembly and Bo",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Rubex-Egypt-Egypt-8617.png",
+      "imageCredit": "شعار Rubex Egypt",
+      "body": "<p>Managing relationships and communications with investors and shareholders.Handling legal matters related to investors and shareholders.Reviewing and drafting contracts, agreements, and legal documents.Following up on General Assembly and Board of Directors procedures.Ensuring compliance with applicable laws and regulatory requirements.Coordinating with relevant governmental and regulatory authorities.Providing legal support on investment and corporate matters.</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/69a308f3-8f7f-44ca-b8da-d25b691bcb14-Investor-Relations-Manager-Rubex-Egypt-Alexandria-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/69a308f3-8f7f-44ca-b8da-d25b691bcb14-Investor-Relations-Manager-Rubex-Egypt-Alexandria-Egypt"
+      },
+      "fields": {
+        "الجهة": "Rubex Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "5-10 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "الموقع": "Bourj Alarab",
+        "التقديم": "Bachelor's degree in Law .Registered with the Egyptian Bar Association.Minimum 5 years of relevant legal experience.Strong knowledge of Egyptian Companies Law and Investment Law.Experience in handling shareholders' affairs, corporate legal matters, and investment procedures.Familiarity with corporat",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-28df0ec366b9",
+      "title": "Cold Caller / Appointment Setter",
+      "date": "2026-12-31",
+      "subtitle": "We are looking for a motivated Cold Caller / Appointment Setter to contact business owners and senior executives in the US market, introduce the company's financial advisory services, and schedule qualified meetings for the senior banking t",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار Vortex Capital",
+      "body": "<p>We are looking for a motivated Cold Caller / Appointment Setter to contact business owners and senior executives in the US market, introduce the company's financial advisory services, and schedule qualified meetings for the senior banking team.Key ResponsibilitiesMake outbound calls to CEOs, CFOs, founders, and business owners in the US market.Introduce the company's services and generate interest through professional conversations.Schedule qualified meetings for senior bankers.Follow provided</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/19bffe61-78c7-49f9-8fcc-b1e3509fe6aa-Cold-Caller---Appointment-Setter-Vortex-Capital-Zurich-Switzerland",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/19bffe61-78c7-49f9-8fcc-b1e3509fe6aa-Cold-Caller---Appointment-Setter-Vortex-Capital-Zurich-Switzerland"
+      },
+      "fields": {
+        "الجهة": "Vortex Capital",
+        "النوع": "Full Time",
+        "الخبرة": "1-5 years",
+        "الراتب": "800 to 2500 USD Per Month",
+        "المجال": "Sales/Retail",
+        "التقديم": "1–5 years of experience in cold calling, telesales, or appointment setting.Previous B2B sales or cold-calling experience is preferred.Fluent English with a clear, neutral accent.Strong communication, persuasion, and objection-handling skills.Comfortable making outbound calls for 6–7 hours daily.Able",
+        "عدد المطلوب": "20 open vacancies"
+      }
+    },
+    {
+      "id": "rss-f72ecc6ec256",
+      "title": "Marketing Specialist",
+      "date": "2026-12-31",
+      "subtitle": "Follow up and execute multi-channel marketing communication campaigns that support retail promotions, product launches, and seasonal eventsCross-Functional Collaboration: Work closely with graphic design, sales, and e-commerce teams to ensu",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/68590478168c135984e6bd.png",
+      "imageCredit": "شعار Raya Distribution",
+      "body": "<p>Follow up and execute multi-channel marketing communication campaigns that support retail promotions, product launches, and seasonal eventsCross-Functional Collaboration: Work closely with graphic design, sales, and e-commerce teams to ensure alignment on full campaignFollow up with the Merchandising team regarding campaign offers and any price changes, to ensure the campaigns’ execution based on the planned calendar.Assist in creating content (copy, headlines, captions, TOVs) for retail, e-com</p>",
+      "tags": [
+        "Media/Journalism/Publishing"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/cc8228d6-5259-4525-b823-bdcc2335bdc1-Marketing-Specialist-Raya-Distribution-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/cc8228d6-5259-4525-b823-bdcc2335bdc1-Marketing-Specialist-Raya-Distribution-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Raya Distribution",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Media/Journalism/Publishing",
+        "الموقع": "Maadi",
+        "التقديم": "Communication skillsReliabilityComplianceAdaptability Time managementFlexibilityAware of Raya’s CultureUnderstanding of design concepts & corporate identityUnderstanding of integrated marketing communicationAbility to visualize ideas and messages under pressure.Strong communication skills; comfortab",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-fe28c6e7b317",
+      "title": "Non-Voice Customer Support Representatives | B2+ English",
+      "date": "2026-12-31",
+      "subtitle": "Your next opportunity starts with our UAE customer experience team!Engage with customers through chats and outbound calls, delivering smooth and effective support.Respond promptly to customer inquiries and provide accurate information.Liste",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>Your next opportunity starts with our UAE customer experience team!Engage with customers through chats and outbound calls, delivering smooth and effective support.Respond promptly to customer inquiries and provide accurate information.Listen to customer concerns, acknowledge complaints, and turn challenges into solutions.Process orders, forms, applications, and service requests with accuracy and efficiency.Assist customers with mobile services, home services, and fixed-line inquiries.Deliver pr</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/58bd1133-25ad-451b-981e-462029b444d9-Non-Voice-Customer-Support-Representatives---B2--English-Etisalat-CX-Solutions-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/58bd1133-25ad-451b-981e-462029b444d9-Non-Voice-Customer-Support-Representatives---B2--English-Etisalat-CX-Solutions-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "0-2 years",
+        "الراتب": "Negotiable",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Maadi",
+        "التقديم": "What We’re Looking ForUniversity graduates (graduation certificate required).B2 English proficiency or above.Egyptian nationals only.Maximum age: 34 years.Male applicants must have completed military service, obtained an exemption, or have a valid postponement.",
+        "عدد المطلوب": "10 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e697292a7cb3",
+      "title": "Data Steward",
+      "date": "2026-12-31",
+      "subtitle": "Maintain our business glossary, data dictionary and data catalogManage the central KPI registry, keeping definitions and calculations consistent across reportsDefine data quality rules, monitor results, and resolve recurring issues at the r",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Nahdet-Misr-Publishing-Group-Egypt-1272.png",
+      "imageCredit": "شعار Nahdet Misr Publishing Group",
+      "body": "<p>Maintain our business glossary, data dictionary and data catalogManage the central KPI registry, keeping definitions and calculations consistent across reportsDefine data quality rules, monitor results, and resolve recurring issues at the root causeDocument data lineage from source system to dashboardWork with data owners and IT to apply data governance policies and follow up on complianceReport on governance and data quality, and recommend improvements</p>",
+      "tags": [
+        "Analyst/Research"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/f8aad6ec-d6ac-4965-9af0-a8e41f3178a1-Data-Steward-Nahdet-Misr-Publishing-Group-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/f8aad6ec-d6ac-4965-9af0-a8e41f3178a1-Data-Steward-Nahdet-Misr-Publishing-Group-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Nahdet Misr Publishing Group",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Analyst/Research",
+        "الموقع": "Mohandessin",
+        "التقديم": "Bachelor's degree in Data Science, Computer Science, Business Administration or a related field2+ years of experienceStrong understanding of data governance frameworks and KPI standardizationExperience with business glossaries, data lineage and data quality rulesStrong Excel and reporting skills, pl",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e276df63ae8e",
+      "title": "Customer Service Representatives | B2+ English",
+      "date": "2026-12-31",
+      "subtitle": "Your next opportunity starts with our UAE customer experience team!Be the first point of contact for business customers through inbound calls.Handle customer inquiries promptly and professionally.Listen to customer concerns, address complai",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>Your next opportunity starts with our UAE customer experience team!Be the first point of contact for business customers through inbound calls.Handle customer inquiries promptly and professionally.Listen to customer concerns, address complaints, and provide effective solutions.Process customer orders, forms, applications, and service requests accurately.Deliver a positive customer experience and ensure customer satisfaction.Why Join Us?Social and medical insurance from day one.Fully paid trainin</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/960f2e13-cc77-4eee-80dc-ca049c296119-Customer-Service-Representatives---B2--English-Etisalat-CX-Solutions-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/960f2e13-cc77-4eee-80dc-ca049c296119-Customer-Service-Representatives---B2--English-Etisalat-CX-Solutions-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "0-2 years",
+        "الراتب": "Negotiable",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Maadi",
+        "التقديم": "What We’re Looking ForUniversity graduates (graduation certificate required).B2 English proficiency or above.Egyptian nationals only.Maximum age: 34 years.Male applicants must have completed military service, obtained an exemption, or have a valid postponement.",
+        "عدد المطلوب": "10 open vacancies"
+      }
+    },
+    {
+      "id": "rss-f2652ff62864",
+      "title": "Outdoor Sales Representative – Food & Frozen Products",
+      "date": "2026-12-31",
+      "subtitle": "Sedra Foods is looking for an ambitious and results-driven Outdoor Sales Representative to join our sales team and expand our market presence across Cairo and Giza.The successful candidate will be responsible for developing new business opp",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>Sedra Foods is looking for an ambitious and results-driven Outdoor Sales Representative to join our sales team and expand our market presence across Cairo and Giza.The successful candidate will be responsible for developing new business opportunities, maintaining strong customer relationships, and achieving sales targets within the food and frozen products sector.Key ResponsibilitiesAchieve monthly sales targets and assigned KPIs.Conduct daily customer visits according to assigned sales routes.</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/d0c8b040-6f40-4d56-aec6-d6eddeb773ec-Outdoor-Sales-Representative-%E2%80%93-Food---Frozen-Products-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/d0c8b040-6f40-4d56-aec6-d6eddeb773ec-Outdoor-Sales-Representative-%E2%80%93-Food---Frozen-Products-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "الموقع": "Giza",
+        "التقديم": "1–3 years of experience in outdoor sales.Previous experience in the food and frozen products industry is required.Strong knowledge of sales routes and commercial areas across Cairo and Giza.Excellent selling, negotiation, and communication skills.Proven ability to achieve sales targets.Ability to ac",
+        "عدد المطلوب": "3 open vacancies"
+      }
+    },
+    {
+      "id": "rss-ba0be3197d59",
+      "title": "Developers & Contractors Relations Officer",
+      "date": "2026-12-31",
+      "subtitle": "We are looking for a Developers & Contractors Relations Officer to build and maintain strong business relationships with real estate developers, main contractors, and engineering consultancies. The role focuses on promoting the Group's serv",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/13229078866a0f5d156c1b.png",
+      "imageCredit": "شعار El Alfy Group",
+      "body": "<p>We are looking for a Developers &amp; Contractors Relations Officer to build and maintain strong business relationships with real estate developers, main contractors, and engineering consultancies. The role focuses on promoting the Group's services, identifying new business opportunities, and following up on potential projects from initial contact through to contract award.Key ResponsibilitiesBuild and develop strong relationships with real estate developers, main contractors, and engineering consu</p>",
+      "tags": [
+        "Business Development"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/e0ae2bd0-c13b-4361-801b-c35d70828246-Developers---Contractors-Relations-Officer-El-Alfy-Group-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/e0ae2bd0-c13b-4361-801b-c35d70828246-Developers---Contractors-Relations-Officer-El-Alfy-Group-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "El Alfy Group",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Business Development",
+        "الموقع": "Maadi",
+        "التقديم": "Bachelor's degree in a relevant field.3–5 years of experience in business development or sales within the building materials, contracting, or finishing works industries.Established professional network with real estate developers and contractors.Good command of English, both written and spoken.Valid",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-30372ec0241a",
+      "title": "Senior Internal Audit",
+      "date": "2026-12-31",
+      "subtitle": "Plan and conduct internal audit assignments, including risk assessment and audit program preparation.Evaluate internal controls, financial operations, accounting systems, and compliance with company policies and applicable regulations.Analy",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Al-Watania-Poultry-Egypt-25246-1592814314.jpg",
+      "imageCredit": "شعار Al Watania Poultry",
+      "body": "<p>Plan and conduct internal audit assignments, including risk assessment and audit program preparation.Evaluate internal controls, financial operations, accounting systems, and compliance with company policies and applicable regulations.Analyze financial and operational data using ERP systems (Axapta and Soos) to identify irregularities, control weaknesses, and potential fraud.Review business processes, asset utilization, and operational efficiency, recommending improvements and cost-control meas</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/6b186317-8a4a-433b-84f5-a3fb9af15a92-Senior-Internal-Audit-Al-Watania-Poultry-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/6b186317-8a4a-433b-84f5-a3fb9af15a92-Senior-Internal-Audit-Al-Watania-Poultry-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Al Watania Poultry",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Smart Village",
+        "التقديم": "Bachelor's degree in Accounting, Finance, or a related field.4–6 years of experience in Internal or External Audit.Experience with ERP systems is preferred.Experience in the poultry, food manufacturing, or animal production industry is an advantage.Strong analytical, mathematical, communication, and",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-9c3d93f50d2d",
+      "title": "Sea Freight Operations",
+      "date": "2026-12-31",
+      "subtitle": "Handle the full cycle of sea freight shipments, both import and export (FCL and LCL).Coordinate with shipping lines, overseas agents, customs brokers, and transporters.Prepare and review shipping documents: Bill of Lading, commercial invoic",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/8791305776581579ce16d8.jpeg",
+      "imageCredit": "شعار Be Safe For Shipping Services",
+      "body": "<p>Handle the full cycle of sea freight shipments, both import and export (FCL and LCL).Coordinate with shipping lines, overseas agents, customs brokers, and transporters.Prepare and review shipping documents: Bill of Lading, commercial invoice, packing list, certificate of origin, and others.Book containers and space with shipping lines, and follow up on vessel schedules and cut-off dates.Track shipments and keep clients informed with timely updates.Coordinate customs clearance, port procedures,</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4499db06-f372-4fcf-9be4-1fe2bcad87e2-Sea-Freight-Operations-Be-Safe-For-Shipping-Services-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4499db06-f372-4fcf-9be4-1fe2bcad87e2-Sea-Freight-Operations-Be-Safe-For-Shipping-Services-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Be Safe For Shipping Services",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "الموقع": "Maadi",
+        "التقديم": "Bachelor's degree in Commerce, Business, Logistics, or a related field.2–4 years of experience in sea freight operations (import and export) at a freight forwarder or shipping agency.Strong knowledge of Incoterms, shipping documents, and customs procedures in Egypt.Good command of English (written a",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-0d2d41a2e550",
+      "title": "Freight Sales Executive",
+      "date": "2026-12-31",
+      "subtitle": "Identify and develop new business opportunities with importers, exporters, and manufacturers.Promote our sea freight (FCL/LCL) and land freight services.Prepare competitive quotations and follow up with clients until deals are closed.Build",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/8791305776581579ce16d8.jpeg",
+      "imageCredit": "شعار Be Safe For Shipping Services",
+      "body": "<p>Identify and develop new business opportunities with importers, exporters, and manufacturers.Promote our sea freight (FCL/LCL) and land freight services.Prepare competitive quotations and follow up with clients until deals are closed.Build and maintain strong long-term relationships with existing customers.Coordinate closely with the operations team to ensure smooth service delivery.Conduct client visits, calls, and meetings to understand shipping needs.Monitor market rates, competitors, and tr</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/270dc212-1ac1-4753-98c8-bf7fd62a0eb8-Freight-Sales-Executive-Be-Safe-For-Shipping-Services-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/270dc212-1ac1-4753-98c8-bf7fd62a0eb8-Freight-Sales-Executive-Be-Safe-For-Shipping-Services-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Be Safe For Shipping Services",
+        "النوع": "Full Time",
+        "الخبرة": "2-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "الموقع": "Maadi",
+        "التقديم": "Bachelor's degree in Business, Commerce, or a related field.2–5 years of sales experience in freight forwarding, shipping, or logistics.Proven track record of meeting sales targets.Solid understanding of freight rates, Incoterms, and shipping procedures.Excellent English communication and negotiatio",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-9aac09f2b044",
+      "title": "Quality Assurance Inspector",
+      "date": "2026-12-31",
+      "subtitle": "Sedra Foods is looking for a Quality Control Inspector to join our Operations Department and ensure product quality and food safety across our third-party manufacturing facilities.Key ResponsibilitiesMonitor production processes at third-pa",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار WUZZUF jobs",
+      "body": "<p>Sedra Foods is looking for a Quality Control Inspector to join our Operations Department and ensure product quality and food safety across our third-party manufacturing facilities.Key ResponsibilitiesMonitor production processes at third-party manufacturing facilities to ensure compliance with company specifications and quality standards.Inspect incoming raw materials, in-process products, and finished goods.Monitor the production, frying, freezing, packaging, and storage processes.Ensure compl</p>",
+      "tags": [
+        "Quality"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/661501ee-77ca-42df-b482-570de95ad8f6-Quality-Assurance-Inspector-Minya-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/661501ee-77ca-42df-b482-570de95ad8f6-Quality-Assurance-Inspector-Minya-Egypt"
+      },
+      "fields": {
+        "الجهة": "WUZZUF jobs",
+        "النوع": "Full Time",
+        "الخبرة": "1-2 years",
+        "الراتب": "Negotiable",
+        "المجال": "Quality",
+        "الموقع": "Menia",
+        "التقديم": "Bachelor's degree in Agriculture, Food Science, Food Technology, or a related field.1–2 years of hands-on experience in quality control within the food manufacturing industry.Previous experience in frozen French fries manufacturing is highly preferred.Experience in frozen vegetables and fruits is al",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-bf7553640bd7",
+      "title": "Accountant",
+      "date": "2026-12-31",
+      "subtitle": "RESPONSIBILITIES:Process accounts payable and receivable transactions accurately and in a timely manner.Monitor and follow up on customer and vendor accounts, including payments, discrepancies, and other reports.Enter and maintain financial",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Pro-Tec-Egypt-Egypt-10948-1525701631.jpg",
+      "imageCredit": "شعار PRO-TEC Egypt",
+      "body": "<p>RESPONSIBILITIES:Process accounts payable and receivable transactions accurately and in a timely manner.Monitor and follow up on customer and vendor accounts, including payments, discrepancies, and other reports.Enter and maintain financial data in accounting software and relevant databases.Generate invoices, extracts, e-invoices, checks, and payment vouchers.Reconcile bank statements and assist in the preparation of financial reports.Ensure compliance with tax regulations and coordinate with t</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/83ab41da-5241-4c12-97e5-f22d5ffe0745-Accountant-PRO-TEC-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/83ab41da-5241-4c12-97e5-f22d5ffe0745-Accountant-PRO-TEC-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "PRO-TEC Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Sheraton",
+        "التقديم": "QUALIFICATIONS AND EXPERIENCE2-4 years experience in a similar role.Proven work experience as an Accountant or in a similar financial role.Bachelor’s degree in Commerce, with a major in accounting.Solid knowledge of tax regulations, including VAT, Withholding Tax (WHT), and Income Tax.Proficiency in",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-626b29615e8d",
+      "title": "Stock Controller",
+      "date": "2026-12-31",
+      "subtitle": "Monitor and maintain accurate records of all stock movements, including receipts, issues, transfers, and adjustments.Conduct regular physical inventory counts and reconcile discrepancies between physical stock and system records.Coordinate",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Pro-Tec-Egypt-Egypt-10948-1525701631.jpg",
+      "imageCredit": "شعار PRO-TEC Egypt",
+      "body": "<p>Monitor and maintain accurate records of all stock movements, including receipts, issues, transfers, and adjustments.Conduct regular physical inventory counts and reconcile discrepancies between physical stock and system records.Coordinate with procurement, warehouse, and sales teams to ensure optimal stock levels and timely replenishment.Implement and enforce inventory control procedures to minimize stock loss, damage, and obsolescence.Prepare and submit detailed inventory reports, highlightin</p>",
+      "tags": [
+        "Logistics/Supply Chain"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/9e38fb8c-392a-4eb2-b7ca-4d1efd08cfae-Stock-Controller-PRO-TEC-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/9e38fb8c-392a-4eb2-b7ca-4d1efd08cfae-Stock-Controller-PRO-TEC-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "PRO-TEC Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "1-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Logistics/Supply Chain",
+        "الموقع": "Sheraton",
+        "التقديم": "Female only1-3 years of proven experience in stock control, inventory management, or a related field.Strong understanding of inventory control procedures and best practices.Proficiency in using inventory management software and Microsoft Office applications.Excellent organizational and time manageme",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e95e70f8e185",
+      "title": "Office Manager",
+      "date": "2026-12-31",
+      "subtitle": "To oversee daily office operations, administrative processes, facility management, and support functions to ensure an efficient and productive working environment.Key Responsibilities• Manage all office administration activities and support",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Pro-Tec-Egypt-Egypt-10948-1525701631.jpg",
+      "imageCredit": "شعار PRO-TEC Egypt",
+      "body": "<p>To oversee daily office operations, administrative processes, facility management, and support functions to ensure an efficient and productive working environment.Key Responsibilities• Manage all office administration activities and support functions.• Supervise reception, administrative staff, and office assistants.• Oversee office supplies, assets, maintenance, and vendor relationships.• Implement and improve office procedures and policies.• Coordinate travel arrangements, accommodations, and</p>",
+      "tags": [
+        "Operations/Management"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/8cfbc4bf-a19e-44bf-b6af-0e6733f5b00d-Office-Manager-PRO-TEC-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/8cfbc4bf-a19e-44bf-b6af-0e6733f5b00d-Office-Manager-PRO-TEC-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "PRO-TEC Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "5-10 years",
+        "الراتب": "Negotiable",
+        "المجال": "Operations/Management",
+        "الموقع": "Sheraton",
+        "التقديم": "Skills & CompetenciesFemale only.• Leadership and team management.• Strong communication and interpersonal skills.• Planning and organizational skills.• Budgeting and cost control.• Problem-solving and decision-making.• Advanced Microsoft Office proficiency.Qualifications• Bachelor’s Degree in Busin",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-1edeb308c2a2",
+      "title": "Tendering Manager- Fire Fighting & Fire Alarm",
+      "date": "2026-12-31",
+      "subtitle": "Lead and manage the end-to-end tendering process for fire fighting and fire alarm projects, ensuring timely and accurate submission of bids.Analyze tender documents, specifications, and client requirements to develop comprehensive and compe",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Pro-Tec-Egypt-Egypt-10948-1525701631.jpg",
+      "imageCredit": "شعار PRO-TEC Egypt",
+      "body": "<p>Lead and manage the end-to-end tendering process for fire fighting and fire alarm projects, ensuring timely and accurate submission of bids.Analyze tender documents, specifications, and client requirements to develop comprehensive and competitive proposals.Coordinate with engineering, procurement, and project management teams to gather technical and commercial inputs for tender submissions.Prepare detailed cost estimations, risk assessments, and technical documentation in line with project requ</p>",
+      "tags": [
+        "Engineering - Mechanical/Electrical"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4be1e36f-73b4-422f-86e3-8dc04e550b8e-Tendering-Manager--Fire-Fighting---Fire-Alarm-PRO-TEC-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4be1e36f-73b4-422f-86e3-8dc04e550b8e-Tendering-Manager--Fire-Fighting---Fire-Alarm-PRO-TEC-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "PRO-TEC Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "10-15 years",
+        "الراتب": "Negotiable",
+        "المجال": "Engineering - Mechanical/Electrical",
+        "الموقع": "Sheraton",
+        "التقديم": "Education: A Bachelor's degree in Mechanical or Electrical Engineering or a related technical field is typically required.Experience: Relevant experience in bid or tender management, preferably within the fire protection, M&E (Mechanical & Electrical), or construction sectors, with a proven track re",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-f95b87f9329f",
+      "title": "Sales Account Manager",
+      "date": "2026-12-31",
+      "subtitle": "About UsWe are a newly, fast-growing startup agency based in Cairo. We help clients find the right deals through a hands-on, results-driven approach, and we are building a sales team that grows with us. If you like ownership, speed and unca",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/2691069976b0f70485f65b.png",
+      "imageCredit": "شعار Precise & Affordable Risk Services, LLC",
+      "body": "<p>About UsWe are a newly, fast-growing startup agency based in Cairo. We help clients find the right deals through a hands-on, results-driven approach, and we are building a sales team that grows with us. If you like ownership, speed and uncapped earning potential, this role is for you.The RoleAs a Sales Executive, you will own the sales cycle from first contact to closed deal. You will generate and qualify leads, understand client needs, present the right options, negotiate, and close, while bui</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/2b4b569b-968e-4385-8f77-d4d01b34aed6-Sales-Account-Manager-Precise-Affordable-Risk-Services-LLC-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/2b4b569b-968e-4385-8f77-d4d01b34aed6-Sales-Account-Manager-Precise-Affordable-Risk-Services-LLC-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Precise & Affordable Risk Services, LLC",
+        "النوع": "Full Time",
+        "الخبرة": "years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "الموقع": "New Cairo",
+        "التقديم": "Strong communication, presentation, and negotiation skills.Ability to identify customer needs and recommend suitable solutions.Good lead generation, prospecting, and follow-up skills.Ability to manage the sales cycle from initial contact to closing deals.Strong relationship-building and client manag",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-e824a195ed11",
+      "title": "Stock Controller",
+      "date": "2026-12-31",
+      "subtitle": "Key Responsibilities:Monitor and reconcile inventory transactions and balances. Review stock receipts, issues, and transfers. Conduct periodic stock counts and investigate discrepancies. Monitor raw material consumption against the Bill of",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/11779772367e50fb6138cd.png",
+      "imageCredit": "شعار Zinox&Master",
+      "body": "<p>Key Responsibilities:Monitor and reconcile inventory transactions and balances. Review stock receipts, issues, and transfers. Conduct periodic stock counts and investigate discrepancies. Monitor raw material consumption against the Bill of Materials (BOM). Prepare inventory valuation and stock movement reports. Identify slow-moving and obsolete inventory. Ensure compliance with inventory control policies and procedures.</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/c61790e3-f774-42c3-bd78-6a6e278931f6-Stock-Controller-ZinoxMaster-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/c61790e3-f774-42c3-bd78-6a6e278931f6-Stock-Controller-ZinoxMaster-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Zinox&Master",
+        "النوع": "Full Time",
+        "الخبرة": "3-5 years",
+        "الراتب": "10000 to 11000 EGP Per Month",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Obour City",
+        "التقديم": "Bachelor's degree in Commerce, majoring in Accounting. Previous experience in inventory control or stock accounting. Proficiency in Microsoft Office and Microsoft Dynamics. Strong analytical and reporting skills. Excellent attention to detail and problem-solving abilities. Strong communication and o",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-8982710a6ac6",
+      "title": "Retail Sales Representative.",
+      "date": "2026-12-31",
+      "subtitle": "Markaz supports local artisans across Egypt, and sells handmade personal and home accessories.Assist customers with product information and sales transactions/payments (in store and online through WhatsApp, website or social media channels)",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/46167300465478bada88d5.jpeg",
+      "imageCredit": "شعار Egyptian Artisans Company Markaz",
+      "body": "<p>Markaz supports local artisans across Egypt, and sells handmade personal and home accessories.Assist customers with product information and sales transactions/payments (in store and online through WhatsApp, website or social media channels).Cross-sell and up-sell products to maximize purchase value.Complete store administration including inventory, receiving and labeling products and product transfer between branches.Maintain outstanding and updated store inventory and warehouse condition accor</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/62abd274-5499-4049-83b8-8e4e657a01cc-Retail-Sales-Representative--Egyptian-Artisans-Company-Markaz-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/62abd274-5499-4049-83b8-8e4e657a01cc-Retail-Sales-Representative--Egyptian-Artisans-Company-Markaz-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Egyptian Artisans Company Markaz",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "الموقع": "Maadi",
+        "التقديم": "Education: Bachelor degree is required.Language: Proficiency in English preferred.Location: Assigned Boutique – subject to rotation in both outlets.Experience: 1-3 years retail sales experience, experience in handcrafts preferred.Experience in inventory taking preferred.Good computer skills.Experien",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-12e389e75bef",
+      "title": "English Instructors",
+      "date": "2026-12-31",
+      "subtitle": "???? ABC Academy is Hiring!Position: English Instructors???? Work Mode: RemoteRequirements:* Egyptians only.* University graduates only.* English proficiency level: B2 or above.* Experience: 1–5 years.* TEFL / CELTA certification is a plus.",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/12915889456b0d5e0533b0b.jpeg",
+      "imageCredit": "شعار ABC Academy",
+      "body": "<p>???? ABC Academy is Hiring!Position: English Instructors???? Work Mode: RemoteRequirements:* Egyptians only.* University graduates only.* English proficiency level: B2 or above.* Experience: 1–5 years.* TEFL / CELTA certification is a plus.Employment Type: Full-Time &amp; Part-Time???? Apply Now!</p>",
+      "tags": [
+        "Training/Instructor"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/6cea3dca-5c63-4ec3-8fc1-9cd92cec18ff-English-Instructors-ABC-Academy-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/6cea3dca-5c63-4ec3-8fc1-9cd92cec18ff-English-Instructors-ABC-Academy-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "ABC Academy",
+        "النوع": "Part Time",
+        "الخبرة": "1-5 years",
+        "الراتب": "Negotiable",
+        "المجال": "Training/Instructor",
+        "التقديم": "Requirements:* Egyptians only.* University graduates only.* English proficiency level: B2 or above.* Experience: 1–5 years.* TEFL / CELTA certification is a plus.Employment Type: Full-Time & Part-Time???? Apply Now!",
+        "عدد المطلوب": "5 open vacancies"
+      }
+    },
+    {
+      "id": "rss-bc60aab423f4",
+      "title": "Administrative Assistant",
+      "date": "2026-12-31",
+      "subtitle": "• Manage daily office operations and provide administrative support to executives and teams• Answer and direct incoming phone calls professionally; take accurate messages and ensure timely follow-up• Maintain an organized filing system &#40",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Logitime-Egypt-Egypt-67068-1740042108.jpg",
+      "imageCredit": "شعار Logitime Egypt",
+      "body": "<p>• Manage daily office operations and provide administrative support to executives and teams• Answer and direct incoming phone calls professionally; take accurate messages and ensure timely follow-up• Maintain an organized filing system &amp;#40;physical and digital&amp;#41; for easy retrieval of records• Schedule meetings, organize calendars, and coordinate travel arrangements• Support the Sales Department by drafting offer cover letters and necessary documentation• Draft formal letters, memos, and oth</p>",
+      "tags": [
+        "Administration"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/b920ac9c-b95c-4551-89f5-5c7d803e2eb9-Administrative-Assistant-Logitime-Egypt-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/b920ac9c-b95c-4551-89f5-5c7d803e2eb9-Administrative-Assistant-Logitime-Egypt-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Logitime Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "0-1 years",
+        "الراتب": "Negotiable",
+        "المجال": "Administration",
+        "الموقع": "Heliopolis",
+        "التقديم": "• Recent graduate or 0-1 years' experience• Proficiency in MS Office (Word, Excel & Outlook)• Very good English• Strong organizational skills with the ability to multi-task• Attention to detail• Excellent written and verbal communication skills",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-b02063db8cc8",
+      "title": "Call Center Agent English level B2",
+      "date": "2026-12-31",
+      "subtitle": "Provide customer support to Etisalat UAE customers through calls.Respond to customer inquiries in a timely and professional manner.Resolve customer issues while ensuring a high level of customer satisfaction.Deliver accurate information abo",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>Provide customer support to Etisalat UAE customers through calls.Respond to customer inquiries in a timely and professional manner.Resolve customer issues while ensuring a high level of customer satisfaction.Deliver accurate information about products and services.Maintain service quality standards and achieve performance targets.Handle customer interactions in accordance with company policies and procedures.What’s in it for you?Net Salary up to 15K EGPFast career growth (In-source)Social &amp; med</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/9f154dfe-4e4a-4f31-97aa-cb60f3044dc1-Call-Center-Agent-English-level-B2-Etisalat-CX-Solutions-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/9f154dfe-4e4a-4f31-97aa-cb60f3044dc1-Call-Center-Agent-English-level-B2-Etisalat-CX-Solutions-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "0-1 years",
+        "الراتب": "13250 to 15250 EGP Per Month",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Mohandessin",
+        "التقديم": "Graduates only.Maximum age: 32 years.Strong written communication and problem-solving skills.Ability to work rotational shifts.",
+        "عدد المطلوب": "6 open vacancies"
+      }
+    },
+    {
+      "id": "rss-14a04201098d",
+      "title": "E& Collection Account Agent (B1 English) Fixed Morning",
+      "date": "2026-12-31",
+      "subtitle": "e&Cx Company is hiring B1 English speakers to contact the customers regarding outstanding payments negotiating solutions, and maintaining high service qulaity",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>e&amp;Cx Company is hiring B1 English speakers to contact the customers regarding outstanding payments negotiating solutions, and maintaining high service qulaity</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/16a08b88-1809-47ad-99cb-958bf41a03d4-E--Collection-Account-Agent-B1-English-Fixed-Morning-Etisalat-CX-Solutions-Giza-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/16a08b88-1809-47ad-99cb-958bf41a03d4-E--Collection-Account-Agent-B1-English-Fixed-Morning-Etisalat-CX-Solutions-Giza-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "years",
+        "الراتب": "8350 to 10000 EGP Per Month",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Mohandessin",
+        "التقديم": "Job Requirements:B1 English is a MUSTUniversity GradesJob Benefits:NET Salary range 8,500/month Commissions up to 4,500 EGPReferral program (2k)Annual salary increaseSocial and medical insuranceFree VPN lineCareer pathChance for promoted after 6 months Transportation allowanceLocation: Mohandseen",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-0030a3262528",
+      "title": "Personnel Specialist (Copy)",
+      "date": "2026-12-31",
+      "subtitle": "We are looking for a Personnel Specialist to join Hudl’s People Operations team in Egypt. The role will support personnel operations for 1,400+ employees and will report directly to the People Operations & Total Rewards Supervisor. The idea",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/17747947786aafa0adf317e.png",
+      "imageCredit": "شعار Hudlstatsbomb",
+      "body": "<p>We are looking for a Personnel Specialist to join Hudl’s People Operations team in Egypt. The role will support personnel operations for 1,400+ employees and will report directly to the People Operations &amp; Total Rewards Supervisor. The ideal candidate will have solid hands-on personnel experience, strong knowledge of Egyptian Labor Law, Social Insurance, and Labor Office procedures, and excellent attention to documentation accuracy and compliance.</p>",
+      "tags": [
+        "Human Resources"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/f3404048-9261-4d1c-957e-5a6cdbd5b1d3-Personnel-Specialist-Copy-Hudlstatsbomb-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/f3404048-9261-4d1c-957e-5a6cdbd5b1d3-Personnel-Specialist-Copy-Hudlstatsbomb-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Hudlstatsbomb",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Human Resources",
+        "التقديم": "· 2–5 years of relevant experience, including at least 2 years of direct personnel experience. · Strong knowledge of Egyptian Labor Law. · Strong knowledge of Egyptian Social Insurance and Labor Office procedures. · Advanced Microsoft Excel skills and basic reporting/data analysis capability. · Expe",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-72f58a42e2ef",
+      "title": "Treasury Manager",
+      "date": "2026-12-31",
+      "subtitle": "Lead daily treasury and liquidity management activities.Develop and maintain short- and medium-term cash flow forecasts.Manage banking relationships and negotiate credit facilities.Oversee trade finance operations, including LCs and LGs.Ens",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/2786401686b279fdf90c50.jpeg",
+      "imageCredit": "شعار Euro Shipping Egypt",
+      "body": "<p>Lead daily treasury and liquidity management activities.Develop and maintain short- and medium-term cash flow forecasts.Manage banking relationships and negotiate credit facilities.Oversee trade finance operations, including LCs and LGs.Ensure compliance with treasury policies, internal controls, and audit requirements.Lead and develop the treasury team while collaborating closely withFinance and Operations departments.</p>",
+      "tags": [
+        "Logistics/Supply Chain"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/8bf59038-bc4c-4bdb-9376-62b81c0193d5-Treasury-Manager-Euro-Shipping-Egypt-Alexandria-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/8bf59038-bc4c-4bdb-9376-62b81c0193d5-Treasury-Manager-Euro-Shipping-Egypt-Alexandria-Egypt"
+      },
+      "fields": {
+        "الجهة": "Euro Shipping Egypt",
+        "النوع": "Full Time",
+        "الخبرة": "8-10 years",
+        "الراتب": "Negotiable",
+        "المجال": "Logistics/Supply Chain",
+        "التقديم": "8-10 years of experience in Treasury, Corporate Finance, or Cash Management.2-3 years of experience in a managerial or supervisory role.Strong expertise in:- Cash Flow Forecasting & Liquidity Management- Banking Relations & Credit Facilities- Letters of Credit (LCs) & Letters of Guarantee (LGs)- Wor",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-a2c621cecb73",
+      "title": "Vendor Acquisition Specialist",
+      "date": "2026-12-31",
+      "subtitle": "Role purposeThe Vendor Acquisition Specialist plays a key role in growing the Mumzworld marketplace by bringing in trusted brands and sellers for mothers, babies and children. The role covers the full seller journey, from identifying and ap",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>Role purposeThe Vendor Acquisition Specialist plays a key role in growing the Mumzworld marketplace by bringing in trusted brands and sellers for mothers, babies and children. The role covers the full seller journey, from identifying and approaching potential sellers to agreeing commercial terms, securing the signed registration form and following up until their products are live. The specialist works closely with Onboarding, Catalogue, Finance, Legal and Operations to resolve blockers and make</p>",
+      "tags": [
+        "Purchasing/Procurement"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/1d87c9dc-83b8-497b-b9e6-c9ffe01059af-Vendor-Acquisition-Specialist-Etisalat-CX-Solutions-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/1d87c9dc-83b8-497b-b9e6-c9ffe01059af-Vendor-Acquisition-Specialist-Etisalat-CX-Solutions-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Purchasing/Procurement",
+        "الموقع": "Maadi",
+        "التقديم": "1 to 3 years of experience in vendor or seller acquisition, business development, sales, buying or account management.Experience in e-commerce, marketplaces, retail or FMCG.A record of meeting acquisition or sales targets.Strong communication, presentation and negotiation skills.Fluent written and s",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-ca68b1fa7f78",
+      "title": "Site Civil Engineer",
+      "date": "2026-12-31",
+      "subtitle": "Coordinate and direct site staff to execute project activates.Ensure that the sub-contractors apply construction quality standards and the use of proper construction techniques.Hand over the resulting structures and services for useConduct",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/122121804466b1f0c3dced2.jpeg",
+      "imageCredit": "شعار Solik Real Estate Investment",
+      "body": "<p>Coordinate and direct site staff to execute project activates.Ensure that the sub-contractors apply construction quality standards and the use of proper construction techniques.Hand over the resulting structures and services for useConduct site inspections and resolve technical issuesManage budget and purchase equipment/materials</p>",
+      "tags": [
+        "Engineering - Construction/Civil/Archite"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/91e3bfe7-f3c5-4b18-8ebe-d3bbfe48b5e6-Site-Civil-Engineer-Solik-Real-Estate-Investment-Alexandria-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/91e3bfe7-f3c5-4b18-8ebe-d3bbfe48b5e6-Site-Civil-Engineer-Solik-Real-Estate-Investment-Alexandria-Egypt"
+      },
+      "fields": {
+        "الجهة": "Solik Real Estate Investment",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Engineering - Construction/Civil/Architecture",
+        "الموقع": "Sidi Gaber",
+        "التقديم": "Males OnlyProject management and supervision skillsBachelor degree in Civil Engineering.Can start work immediately.Alexandria residents only .",
+        "عدد المطلوب": "3 open vacancies"
+      }
+    },
+    {
+      "id": "rss-419c8a29936e",
+      "title": "Lawyer",
+      "date": "2026-12-31",
+      "subtitle": "1. Handle daily legal activities and attend all scheduled court hearings.2. Prepare initial legal memoranda and legal consultations, and submit them to the direct supervisor for review and approval.3. Register and review files of defaulting",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/141063620868c7cc3e3011a.jpeg",
+      "imageCredit": "شعار Erada",
+      "body": "<p>1. Handle daily legal activities and attend all scheduled court hearings.2. Prepare initial legal memoranda and legal consultations, and submit them to the direct supervisor for review and approval.3. Register and review files of defaulting clients, determine the most appropriate legal course of action (Civil/Criminal), and submit recommendations to the direct supervisor for approval.4. Draft statements of claim and legal applications related to microfinance outstanding debts, and submit them t</p>",
+      "tags": [
+        "Legal"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/401a7df0-337a-4537-8097-2cca517a8a57-Lawyer-Erada-Sharqia-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/401a7df0-337a-4537-8097-2cca517a8a57-Lawyer-Erada-Sharqia-Egypt"
+      },
+      "fields": {
+        "الجهة": "Erada",
+        "النوع": "Full Time",
+        "الخبرة": "3-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Legal",
+        "التقديم": "3 years Experience at least Microfinance previous experience is preferred",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-8f6410acebed",
+      "title": "External Auditor",
+      "date": "2026-12-31",
+      "subtitle": "LANDMARKS CONSULTING SOLUTIONS Co. is a back-office (hub) company, representing several accounting and auditing firms located at KSA, with a highly experienced team in accounting, auditing, and financial services, since the year 2022 at Maa",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/14804781466016a4e79aa7.jpeg",
+      "imageCredit": "شعار Landmarks consulting solutions CO",
+      "body": "<p>LANDMARKS CONSULTING SOLUTIONS Co. is a back-office (hub) company, representing several accounting and auditing firms located at KSA, with a highly experienced team in accounting, auditing, and financial services, since the year 2022 at Maadi branch.This is a full-time on-site role for External Auditor, that will be responsible for financial statements audits</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4210abe3-e617-4657-97ff-e20e336ea090-External-Auditor-Landmarks-consulting-solutions-CO-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4210abe3-e617-4657-97ff-e20e336ea090-External-Auditor-Landmarks-consulting-solutions-CO-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Landmarks consulting solutions CO",
+        "النوع": "Full Time",
+        "الخبرة": "3+ years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "الموقع": "Maadi",
+        "التقديم": "Financial Statements Audit skills,Strong Analytical Skills,Ability to work effectively in a team environment,Bachelor’s degree in accounting, Finance, or related field,Proficiency in using Microsoft Office programs, especially Excel and Word,From 3+ years of accounting and auditing experience at (bi",
+        "عدد المطلوب": "3 open vacancies"
+      }
+    },
+    {
+      "id": "rss-1805573d006e",
+      "title": "Senior Product Manager (WUZZUF & Forasna)",
+      "date": "2026-12-31",
+      "subtitle": "About the companyBasharSoft is the company behind Egypt and MENA&#039;s leading hiring ecosystem, home to Wuzzuf, Forasna, iCareer, and Recruitera — connecting millions of job seekers with top employers across the region.About the roleBasha",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/BasharSoft-Egypt-7-1582639963.png",
+      "imageCredit": "شعار BasharSoft",
+      "body": "<p>About the companyBasharSoft is the company behind Egypt and MENA&amp;#039;s leading hiring ecosystem, home to Wuzzuf, Forasna, iCareer, and Recruitera — connecting millions of job seekers with top employers across the region.About the roleBasharSoft runs WUZZUF and Forasna, where job seekers find work and employers find people. We&amp;#039;re looking for a Senior Product Manager to work on both platforms, for job seekers and employers. You will find the right problems, decide what to build, launch it,</p>",
+      "tags": [
+        "IT/Software Development"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/2bd36ab2-2c0b-4039-9178-2872d25d7014-Senior-Product-Manager-WUZZUF---Forasna-BasharSoft-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/2bd36ab2-2c0b-4039-9178-2872d25d7014-Senior-Product-Manager-WUZZUF---Forasna-BasharSoft-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "BasharSoft",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "IT/Software Development",
+        "التقديم": "5+ years of product management experience, with measurable resultsDaily hands-on use of AI toolsStrong analytical skillsStrong problem-solving skillsExcellent UX senseExcellent communication and writing skillsVery good Arabic and English proficiency Ownership and a proactive approachVery high attent",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-3ddbdd22d36e",
+      "title": "Back Office Opportunity | Zero Calls |Chat Only Account",
+      "date": "2026-12-31",
+      "subtitle": "Are you looking to kickstart your career in a dynamic, fast-paced environment without the stress of phone calls? We are thrilled to announce a unique Back Office Opportunity for a Chat-Only Account in the heart of Cairo, Egypt. This is your",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/6619605506b21a4d5efa18.jpeg",
+      "imageCredit": "شعار Etisalat CX Solutions",
+      "body": "<p>Are you looking to kickstart your career in a dynamic, fast-paced environment without the stress of phone calls? We are thrilled to announce a unique Back Office Opportunity for a Chat-Only Account in the heart of Cairo, Egypt. This is your chance to join a professional team where your written communication skills and efficiency take center stage.Overview: As a Chat Support Specialist, you will be the digital voice of our brand, providing seamless support and driving customer satisfaction throu</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/4f4cd2f4-995c-4f14-b0dd-5266bf9a1480-Back-Office-Opportunity---Zero-Calls--Chat-Only-Account-Etisalat-CX-Solutions-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/4f4cd2f4-995c-4f14-b0dd-5266bf9a1480-Back-Office-Opportunity---Zero-Calls--Chat-Only-Account-Etisalat-CX-Solutions-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisalat CX Solutions",
+        "النوع": "Full Time",
+        "الخبرة": "0-3 years",
+        "الراتب": "17500 to 17500 EGP Per Month",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Maadi",
+        "التقديم": "Job Requirements:University graduates only.Maximum age: 34 years.English proficiency: B2 to C1.Males and females are welcome.Males must have completed military service or be exempted.Previous customer service experience is a plus.Good communication and problem-solving skills.",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-17364435fd68",
+      "title": "Customer Service Administrator",
+      "date": "2026-12-31",
+      "subtitle": "Collecting data from our techs in order to submit diagnostic reports and follow up with customers about their air conditioning cases",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/company-logo.png",
+      "imageCredit": "شعار 24seven AC",
+      "body": "<p>Collecting data from our techs in order to submit diagnostic reports and follow up with customers about their air conditioning cases</p>",
+      "tags": [
+        "Customer Service/Support"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/b47674ea-d7a4-41bb-8707-8e8d8abfe7b8-Customer-Service-Administrator-24seven-AC-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/b47674ea-d7a4-41bb-8707-8e8d8abfe7b8-Customer-Service-Administrator-24seven-AC-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "24seven AC",
+        "النوع": "Full Time",
+        "الخبرة": "3-7 years",
+        "الراتب": "17000 to 35000 EGP Per Month",
+        "المجال": "Customer Service/Support",
+        "الموقع": "Nasr City",
+        "التقديم": "Clear background checkAbility to work from 4pm to 1amAbility to work with technical stuffAbility to work from office at Nasr CityFluent English is a must",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-7911ec5b4034",
+      "title": "Sales Manager – Mentor (Medical Devices)",
+      "date": "2026-12-31",
+      "subtitle": "Job Summary:We are seeking an experienced Sales Manager – Mentor to join the Medical Devices team at Pharma Overseas in Cairo. Reporting to the Medical Devices Business Unit Manager, you will grow sales of Johnson products, lead annual cont",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/21043244986a43b34cb2a71.jpeg",
+      "imageCredit": "شعار Pharma Overseas",
+      "body": "<p>Job Summary:We are seeking an experienced Sales Manager – Mentor to join the Medical Devices team at Pharma Overseas in Cairo. Reporting to the Medical Devices Business Unit Manager, you will grow sales of Johnson products, lead annual contracts with major hospitals, and improve profitability through smart pricing and stock planning.Key Duties &amp; Responsibilities:Sales Growth &amp; Team Follow-upIncrease sales of Johnson products by following up on the weekly plans of representatives and managers.Co</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/151148ba-0d2a-4df2-8a05-fbe2519f6974-Sales-Manager-%E2%80%93-Mentor-Medical-Devices-Pharma-Overseas-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/151148ba-0d2a-4df2-8a05-fbe2519f6974-Sales-Manager-%E2%80%93-Mentor-Medical-Devices-Pharma-Overseas-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Pharma Overseas",
+        "النوع": "Full Time",
+        "الخبرة": "5-7 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "التقديم": "Location: CairoEducation: Postgraduate studiesExperience: At least 5 yearsComputer Skills: ExcellentEnglish: Very goodTraining: Sales skills and administrative skillsCore Skills: Communication, customer focus, continuous learning, achieving results, and teamwork",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-f7705a2528e9",
+      "title": "Sales Promoter",
+      "date": "2026-12-31",
+      "subtitle": "Promote and sell makeup and beauty products.Assist customers in choosing suitable makeup products.Demonstrate products and explain their features and benefits.Stay updated on makeup trends and beauty products.Achieve sales targets and provi",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/Mazaya-Egypt-16975-1460476016.jpg",
+      "imageCredit": "شعار Mazaya",
+      "body": "<p>Promote and sell makeup and beauty products.Assist customers in choosing suitable makeup products.Demonstrate products and explain their features and benefits.Stay updated on makeup trends and beauty products.Achieve sales targets and provide excellent customer service.</p>",
+      "tags": [
+        "Sales/Retail"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/bf9c59bf-6dac-4f33-a060-030451c92da9-Sales-Promoter-Mazaya-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/bf9c59bf-6dac-4f33-a060-030451c92da9-Sales-Promoter-Mazaya-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Mazaya",
+        "النوع": "Full Time",
+        "الخبرة": "1-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Sales/Retail",
+        "التقديم": "Previous experience in makeup or cosmetics sales is preferred.Good knowledge of makeup products and brands.Passion for makeup and beauty.Good communication and selling skills.Presentable, energetic, and customer-oriented.",
+        "عدد المطلوب": "1 open vacancies"
+      }
+    },
+    {
+      "id": "rss-3f1531e82bde",
+      "title": "Product Specialist – EES (Medical Devices)",
+      "date": "2026-12-31",
+      "subtitle": "Job Summary:We are seeking a motivated Product Specialist – EES to join the Medical Devices team at Pharma Overseas in Cairo. You will drive sales in your territory, support doctors during medical cases, and train them on the best use of ou",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/21043244986a43b34cb2a71.jpeg",
+      "imageCredit": "شعار Pharma Overseas",
+      "body": "<p>Job Summary:We are seeking a motivated Product Specialist – EES to join the Medical Devices team at Pharma Overseas in Cairo. You will drive sales in your territory, support doctors during medical cases, and train them on the best use of our products. If you enjoy combining sales with hands-on work in the medical field, we would like to hear from you.Key Duties &amp; Responsibilities:Sales &amp; Territory ManagementAchieve the sales target for the territory and its representatives.Organize the distribu</p>",
+      "tags": [
+        "Pharmaceutical"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/e3dba6bd-060a-4e9a-8c86-bf40f65a9393-Product-Specialist-%E2%80%93-EES-Medical-Devices-Pharma-Overseas-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/e3dba6bd-060a-4e9a-8c86-bf40f65a9393-Product-Specialist-%E2%80%93-EES-Medical-Devices-Pharma-Overseas-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Pharma Overseas",
+        "النوع": "Full Time",
+        "الخبرة": "1-3 years",
+        "الراتب": "Negotiable",
+        "المجال": "Pharmaceutical",
+        "التقديم": "Location: CairoEducation: Bachelor's degreeExperience: At least 1 yearComputer Skills: ExcellentEnglish: Very goodTraining: Sales skills and administrative skillsCore Skills: Communication, customer focus, continuous learning, achieving results, and teamwork",
+        "عدد المطلوب": "2 open vacancies"
+      }
+    },
+    {
+      "id": "rss-8f200913fae6",
+      "title": "General Accountant",
+      "date": "2026-12-31",
+      "subtitle": "Review the invoices issued by sales representatives by reviewing the dates, customer name, the models, the prices, total price of the invoice, returned items and the customer’s signature.Review the daily collection of the cash with the sale",
+      "image": "https://images.wuzzuf-data.net/files/company_logo/8928292556a3aa706e16ec.png",
+      "imageCredit": "شعار Etisal Import and Export",
+      "body": "<p>Review the invoices issued by sales representatives by reviewing the dates, customer name, the models, the prices, total price of the invoice, returned items and the customer’s signature.Review the daily collection of the cash with the sales representatives to enter the transactions on the system and Review the invoices of the returned items issued by the sales representatives by reviewing each piece’s price, and bar code on the system to ensure the accuracy of the returns and to be with the ac</p>",
+      "tags": [
+        "Accounting/Finance"
+      ],
+      "link": "https://wuzzuf.net/jobs/p/8abd5f67-c679-4c06-aadd-f12838cfb417-General-Accountant-Etisal-Import-and-Export-Cairo-Egypt",
+      "source": {
+        "name": "WUZZUF",
+        "url": "https://wuzzuf.net/jobs/p/8abd5f67-c679-4c06-aadd-f12838cfb417-General-Accountant-Etisal-Import-and-Export-Cairo-Egypt"
+      },
+      "fields": {
+        "الجهة": "Etisal Import and Export",
+        "النوع": "Full Time",
+        "الخبرة": "2-4 years",
+        "الراتب": "Negotiable",
+        "المجال": "Accounting/Finance",
+        "الموقع": "New Cairo",
+        "التقديم": "Graduated from Faculty of Commerce (Accounting).Experience from 2 years (Preferred Mobile sector).Worked on ERP System (Preferred Microsoft Dynamics AX ).Excellent Command of Arabic & English language skills.",
+        "عدد المطلوب": "1 open vacancies"
       }
     }
   ]
